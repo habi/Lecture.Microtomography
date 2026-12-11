@@ -18,869 +18,871 @@
 
 \begin{document}
 \begin{frame}
-  \titlepage%
-  \mode<beamer>{% QR code to handout PDF on title slide
-    \begin{tikzpicture}[remember picture,overlay]
-      \node[anchor=east,xshift=-5mm,yshift=-10mm] at (current page.east |- current page.center) {%
-        Handout PDF: git.io/JeQxO \(\rightarrow\) \qrcode[height=5cm]{https://habi.github.io/Lecture.Microtomography/XRayMicroTomography.Handout.pdf}%
-      };
-    \end{tikzpicture}
-  }
+    \titlepage%
+    \mode<beamer>{% QR code to handout PDF on title slide
+        \begin{tikzpicture}[remember picture,overlay]
+            \node[anchor=east,xshift=-5mm,yshift=-10mm] at (current page.east |- current page.center) {%
+                Handout PDF: git.io/JeQxO \(\rightarrow\) \qrcode[height=5cm]{https://habi.github.io/Lecture.Microtomography/XRayMicroTomography.Handout.pdf}%
+            };
+        \end{tikzpicture}
+    }
 \end{frame}
 
 %\begin{frame}
-%	\frametitle{Grüessech mitenang!}
-%	\begin{itemize}
-%		\item David Haberthür
-%		\begin{itemize}
-%			\item Physicist by trade
-%			\item \href{https://boris.unibe.ch/2619/}{PhD in high resolution imaging of the lung}, Institute of Anatomy, University of Bern, Switzerland
-%			\item Post-Doc I: \href{https://www.psi.ch/sls/tomcat/}{TOMCAT}, \href{https://www.psi.ch/sls/}{Swiss Light Source}, \href{https://www.psi.ch/}{Paul Scherrer Institute}, Switzerland
-%			\item Post-Doc II: \uct group, Institute of Anatomy, University of Bern, Switzerland
-%		\end{itemize}
-%	\end{itemize}
+%    \frametitle{Grüessech mitenang!}
+%    \begin{itemize}
+%        \item David Haberthür
+%        \begin{itemize}
+%            \item Physicist by trade
+%            \item \href{https://boris.unibe.ch/2619/}{PhD in high resolution imaging of the lung}, Institute of Anatomy, University of Bern, Switzerland
+%            \item Post-Doc I: \href{https://www.psi.ch/sls/tomcat/}{TOMCAT}, \href{https://www.psi.ch/sls/}{Swiss Light Source}, \href{https://www.psi.ch/}{Paul Scherrer Institute}, Switzerland
+%            \item Post-Doc II: \uct group, Institute of Anatomy, University of Bern, Switzerland
+%        \end{itemize}
+%    \end{itemize}
 %\end{frame}
 
 \begin{frame}
-  \frametitle{Grüessech from the \uct group}
+    \frametitle{Grüessech from the \uct group}
     \centering%
     \includegraphics[width=\imagewidth]{./images/team}
-    \hfill%
-    David{\color{ubRed}.}Haberthuer{\color{ubRed}@unibe.ch}%
-    \hfill%
-    Ruslan{\color{ubRed}.}Hlushchuk{\color{ubRed}@unibe.ch}%
-    \hfill%
-    Oleksiy{\color{ubRed}.}Khoma{\color{ubRed}@unibe.ch}%
-    \hfill%
+    \small{%
+        David{\color{ubRed}.}Haberthuer{\color{ubRed}@unibe.ch}%
+        \hfill%
+        Ruslan{\color{ubRed}.}Hlushchuk{\color{ubRed}@unibe.ch}%
+        \hfill%
+        Oleksiy{\color{ubRed}.}Khoma{\color{ubRed}@unibe.ch}%
+    }
 \end{frame}
 
 \begin{frame}
-  \frametitle{\uct-group}
-  \begin{columns}
-    \begin{column}{0.62\linewidth}
-      \begin{itemize}
-        \item microangioCT~\cite{Hlushchuk2018}
-          \begin{itemize}
-            \item Angiogenesis: heart, musculature~\cite{Nording2021} and bones
-            \item Vasculature: (mouse) brain~\cite{Hlushchuk2020}, (human) nerve scaffolds~\cite{Wuthrich2020}, (human) skin flaps~\cite{Zubler2021} and tumors
-          \end{itemize}
-        \item Zebrafish musculature and gills~\cite{MesserliAaldijk2020}
-        \item (Lung) tumor detection and metastasis classification~\cite{Trappetti2021}
-        \item Collaborations with museums~\cite{Bochud2021} and scientist at UniBe~\cite{Halm2021,Kadlag2023,Aaldijk2025} to scan a wide range of specimens, from human hearing bones to meteorites
-        \item Automate \emph{all} the things!~\cite{Haberthuer2021,Haberthuer2023}
-      \end{itemize}
-    \end{column}%
-    \begin{column}{0.38\linewidth}%
-      \centering%
-      \includegraphics<1|handout:0>[width=\imagewidth]{./images/1172}%
-      \only<1|handout:0>{\source{brukersupport.com}{}}%
-      \includegraphics<2|handout:1>[width=\imagewidth]{./images/1272}%
-      \only<2|handout:1>{\source{bruker.com/skyscan1272}{}}%
-      \includegraphics<3|handout:0>[width=\imagewidth]{./images/2214}%
-      \only<3|handout:0>{\source{bruker.com/skyscan2214}{}}%
-    \end{column}%
-  \end{columns}%
+    \frametitle{\uct-group}
+    \begin{columns}
+        \begin{column}{0.62\linewidth}
+            \begin{itemize}
+                \item microangioCT~\cite{Hlushchuk2018}
+                    \begin{itemize}
+                        \item Angiogenesis: heart, musculature~\cite{Nording2021} and bones
+                        \item Vasculature: (mouse) brain~\cite{Hlushchuk2020}, (human) nerve scaffolds~\cite{Wuthrich2020}, (human) skin flaps~\cite{Zubler2021} and tumors
+                    \end{itemize}
+                \item Zebrafish musculature and gills~\cite{MesserliAaldijk2020}
+                \item (Lung) tumor detection and metastasis classification~\cite{Trappetti2021}
+                \item Collaborations with museums~\cite{Bochud2021} and scientists at UniBe~\cite{Halm2021,Kadlag2023,Aaldijk2025} to scan a wide range of specimens, from human hearing bones to meteorites
+                \item Automate \emph{all} the things!~\cite{Haberthuer2021,Haberthuer2023}
+            \end{itemize}
+        \end{column}%
+        \begin{column}{0.38\linewidth}%
+            \centering%
+            \includegraphics<1|handout:0>[width=\imagewidth]{./images/1172}%
+            \only<1|handout:0>{\source{brukersupport.com}{}}%
+            \includegraphics<2|handout:1>[width=\imagewidth]{./images/1272}%
+            \only<2|handout:1>{\source{bruker.com/skyscan1272}{}}%
+            \includegraphics<3|handout:0>[width=\imagewidth]{./images/2214}%
+            \only<3|handout:0>{\source{bruker.com/skyscan2214}{}}%
+        \end{column}%
+    \end{columns}%
 \end{frame}
 
 \begin{frame}{Learning objectives}
-  \begin{itemize}
-    \item How does (micro) computed tomography work?
-    \item How do you actually see things in your sample?
     \begin{itemize}
-      \item How do you get contrast?
-      \item How do you scan your sample to be able to see what you want to see?
-      \item How do you need to prepare the sample to see what you want to see?
+        \item How does (micro) computed tomography work?
+        \item How do you actually see things in your sample?
+            \begin{itemize}
+                \item How do you get contrast?
+                \item How do you scan your sample to be able to see what you want to see?
+                \item How do you need to prepare the sample to see what you want to see?
+            \end{itemize}
+        \item How do you get \only<1|handout:0>{nice images of your sample}\only<2|handout:1>{quantitative data from your tomographic dataset}?
     \end{itemize}
-    \item How do you get \only<1|handout:0>{nice images of your sample?}\only<2|handout:1>{quantitative data from your tomographic dataset}.
-  \end{itemize}
 \end{frame}
 
 \begin{frame}{Contents}
-  \tableofcontents
+    \tableofcontents
 \end{frame}
 
 \section{Overview}
 \begin{frame}
-  \frametitle<1|handout:1>{Computed tomography}
-  \frametitle<2-|handout:2>{micro-Computed tomography}
-  \begin{columns}%
-    % https://de.wikipedia.org/wiki/Goldener_Schnitt#/media/Datei:Golden_ratio_line_percentages.svg
-    % 61.8% vs. 38.2%
-    \begin{column}{0.62\textwidth}%
-      \begin{itemize}%
-        \item<1-|handout:1-> Allows for imaging dense and non-transparent samples
-        \item<1-|handout:1-> Non-destructive imaging\uncover<2-|handout:2>{, thus compatible with routine sample preparation}
-        \item<1-|handout:1-> Results in three-dimensional images \uncover<2-|handout:2>{with calibrated and isotropic voxels at \unit{\micro\meter} resolution}
-        \only<1|handout:1>{\item Covers a large range of sample sizes}
-        \only<2-|handout:2>{\item Covers a \emph{very} large range of sample sizes}
-        \item<2-|handout:2> Small (biological) samples%
-        \item<2-|handout:2> Enables correlative imaging pipelines, scanning of precious biological samples, as well as museum \& collection material
-      \end{itemize}%
-    \end{column}%
-    \begin{column}{0.38\textwidth}%%
-      \centering%
-      \only<1|handout:1>{%
-        \pgfmathsetlength{\imagescale}{\imagewidth/512}%
-        \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
-        \def\y{361}% scalebar-y at 90% of image height of 401px = 361
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
-          % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
-          %\draw[|-|,blue,thick] (0,200) -- (512,200) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{250.0096}{\milli\meter} (512px) TEMPORARY!};
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
-        \end{tikzpicture}%
-        \sourcecite{Clark2013}{Subject \emph{C3L-02465}}%
-      }%
-      \only<2-|handout:2>{%
-        \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
-        \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
-        \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse}};
-          % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
-        \end{tikzpicture}%
-      }%
-      \only<3|handout:0>{%
-        \begin{tikzpicture}[remember picture,overlay]%
-          \node at (current page.center){%
-            \mode<beamer>{\animategraphics[loop,autoplay,width=\paperwidth,every=\everyframe]{24}{./movies/mouse_skull/mouse_skull}{000}{236}}%
-            \mode<handout>{\includegraphics[width=\paperwidth]{./movies/mouse_skull/mouse_skull075}}
-          };%
-        \end{tikzpicture}%
-      }%
-    \end{column}%
-  \end{columns}%
+    \frametitle<1|handout:1>{Computed tomography}
+    \frametitle<2-|handout:2>{micro-Computed tomography}
+    \begin{columns}%
+        % https://de.wikipedia.org/wiki/Goldener_Schnitt#/media/Datei:Golden_ratio_line_percentages.svg
+        % 61.8% vs. 38.2%
+        \begin{column}{0.62\textwidth}%
+            \begin{itemize}%
+                \item<1-|handout:1-> Allows for imaging dense and non-transparent samples
+                \item<1-|handout:1-> Non-destructive imaging\uncover<2-|handout:2>{, thus compatible with routine sample preparation}
+                \item<1-|handout:1-> Results in three-dimensional images \uncover<2-|handout:2>{with calibrated and isotropic voxels at \unit{\micro\meter} resolution}
+                    \only<1|handout:1>{
+                \item Covers a large range of sample sizes}
+                    \only<2-|handout:2>{
+                \item Covers a \emph{very} large range of sample sizes}
+                \item<2-|handout:2> Small (biological) samples%
+                \item<2-|handout:2> Enables correlative imaging pipelines, scanning of precious biological samples, as well as museum \& collection material
+            \end{itemize}%
+        \end{column}%
+        \begin{column}{0.38\textwidth}%%
+            \centering%
+            \only<1|handout:1>{%
+                \pgfmathsetlength{\imagescale}{\imagewidth/512}%
+                \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
+                \def\y{361}% scalebar-y at 90% of image height of 401px = 361
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
+                    % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
+                    %\draw[|-|,blue,thick] (0,200) -- (512,200) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{250.0096}{\milli\meter} (512px) TEMPORARY!};
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
+                \end{tikzpicture}%
+                \sourcecite{Clark2013}{Subject \emph{C3L-02465}}%
+            }%
+            \only<2-|handout:2>{%
+                \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
+                \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
+                \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse}};
+                    % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
+                \end{tikzpicture}%
+            }%
+            \only<3|handout:0>{%
+                \begin{tikzpicture}[remember picture,overlay]%
+                    \node at (current page.center){%
+                        \mode<beamer>{\animategraphics[loop,autoplay,width=\paperwidth,every=\everyframe]{24}{./movies/mouse_skull/mouse_skull}{000}{236}}%
+                        \mode<handout>{\includegraphics[width=\paperwidth]{./movies/mouse_skull/mouse_skull075}}
+                    };%
+                \end{tikzpicture}%
+            }%
+        \end{column}%
+    \end{columns}%
 \end{frame}
 
 \subsection{Imaging methods}
 \begin{frame}
-  \frametitle{Imaging methods}
-  \begin{columns}%
-    \begin{column}{0.5\textwidth}%
-      \citeslide{./images/MIC-AM_techniques}{https://www.anatomie.unibe.ch/tschanz}{Advanced Microscopy Lecture 2018}{Stefan Tschanz}{copied with permission}%
-    \end{column}%
-    \begin{column}{0.5\textwidth}%
-      \begin{itemize}%
-        \item \href{https://ilias.unibe.ch/goto_ilias3_unibe_sess_3022933.html}{\emph{Light Sheet Microscopy}} by Nadia Mercader Huber
-        \item X-ray imaging
-        \item Electron microscopy
-          \begin{itemize}%
-            \item \href{https://ilias.unibe.ch/goto_ilias3_unibe_sess_3022941.html}{\emph{Transmission Electron Microscopy} by Dimitri Vanhecke}
-            \item \href{https://ilias.unibe.ch/goto_ilias3_unibe_sess_3022943.html}{\emph{Scanning Electron Microscopy} by Sabine Kässmeyer and Ivana Jaric}
-            \item \href{https://ilias.unibe.ch/goto_ilias3_unibe_sess_3022945.html}{\emph{Cryoelectron Microscopy \& Serial Block Face SEM} by Ioan Iacovache}
-          \end{itemize}%
-      \end{itemize}%
-    \end{column}%
-  \end{columns}%
+    \frametitle{Imaging methods}
+    \begin{columns}%
+        \begin{column}{0.5\textwidth}%
+            \citeslide{./images/MIC-AM_techniques}{https://www.anatomie.unibe.ch/tschanz}{Advanced Microscopy Lecture 2018}{Stefan Tschanz}{copied with permission}%
+        \end{column}%
+        \begin{column}{0.5\textwidth}%
+            \begin{itemize}%
+                \item \href{https://ilias.unibe.ch/goto_ilias3_unibe_sess_3022933.html}{\emph{Light Sheet Microscopy}} by Nadia Mercader Huber
+                \item X-ray imaging
+                \item Electron microscopy
+                    \begin{itemize}%
+                        \item \href{https://ilias.unibe.ch/goto_ilias3_unibe_sess_3022941.html}{\emph{Transmission Electron Microscopy} by Dimitri Vanhecke}
+                        \item \href{https://ilias.unibe.ch/goto_ilias3_unibe_sess_3022943.html}{\emph{Scanning Electron Microscopy} by Sabine Kässmeyer and Ivana Jaric}
+                        \item \href{https://ilias.unibe.ch/goto_ilias3_unibe_sess_3022945.html}{\emph{Cryoelectron Microscopy \& Serial Block Face SEM} by Ioan Iacovache}
+                    \end{itemize}%
+            \end{itemize}%
+        \end{column}%
+    \end{columns}%
 \end{frame}
 
-\section{Tomography}
 \begin{frame}
-  \frametitle{CT Scanner}
-  \centering
-  \mode<beamer>{%
-    \animategraphics[loop,autoplay,height=\imageheight,every=\everyframe]{24}{./movies/ct-scanner/ct-scanner0}{001}{480}%
-    \source{youtu.be/2CWpZKuy-NE}{}%
-  }
-  \mode<handout>{%
-    \includegraphics[height=\imageheight]{./movies/ct-scanner/ct-scanner0001}%
-    \source{youtu.be/2CWpZKuy-NE}{}%
-  }
-  \note{From \href{https://www.bruker.com/products/microtomography/micro-ct-for-sample-scanning/x-ray-micro-ct-microtomography.html}{Bruker Homepage}:
-    Micro computed tomography or micro-CT is x-ray imaging in 3D, by the same method used in hospital CT (or CAT) scans, but on a small scale with massively increased resolution.
-    It really represents 3D microscopy, where very fine scale internal structure of objects is imaged non-destructively.
-  No sample preparation, no staining, no thin slicing---a single scan will image your sample's complete internal 3D structure at high resolution, plus you get your intact sample back at the end!}
+    \frametitle{CT-Scanner}
+    \centering%
+    \mode<beamer>{%
+        \animategraphics[loop,autoplay,height=\imageheight,every=\everyframe]{24}{./movies/ct-scanner/ct-scanner0}{001}{480}%
+        \source{youtu.be/2CWpZKuy-NE}{}%
+    }%
+    \mode<handout>{%
+        \includegraphics[height=\imageheight]{./movies/ct-scanner/ct-scanner0001}%
+        \source{youtu.be/2CWpZKuy-NE}{}%
+    }%
+    \note{From \href{https://www.bruker.com/products/microtomography/micro-ct-for-sample-scanning/x-ray-micro-ct-microtomography.html}{Bruker Homepage}:
+        Micro computed tomography or micro-CT is X-ray imaging in 3D, by the same method used in hospital CT (or CAT) scans, but on a small scale with massively increased resolution.
+        It really represents 3D microscopy, where very fine scale internal structure of objects is imaged non-destructively.
+    No sample preparation, no staining, no thin slicing - a single scan will image your sample's complete internal 3D structure at high resolution, plus you get your intact sample back at the end!}
 \end{frame}
 
 \subsection{History}
+
 \begin{frame}
-  \frametitle<1>{History}
-  \frametitle<2->{CT History}
-  \begin{columns}
-    \begin{column}{0.49\linewidth}
-      \begin{itemize}
-        \item 1895: Wilhelm Conrad Röntgen discovers X-rays
-        \item<2-> \citeyear{Cormack1963}:~\citeauthor{Cormack1963} used a collimated \ce{^{60}Co} source and a Geiger counter as a detector~\cite{Cormack1963}%
-        \item<3-> \citeyear{Hounsfield1976a}~\citeauthor{Hounsfield1976a} worked on first clinical scanner~\cite{Hounsfield1976a}%
-        \item<5-> Nobel Prize in 1979, jointly for Allan Cormack and Godfrey Hounsfield
-        \item<6-> CT scanner generations
-          \begin{itemize}
-            \item<6-> First generation
-            \item<7-> Second generation
-            \item<8> Third generation
-          \end{itemize}
-      \end{itemize}
-    \end{column}
-    \begin{column}{0.49\linewidth}
-      \centering%
-      %\begin{overlayarea}{\linewidth}{\imageareaheight}
-      \includegraphics<1>[height=\imageheight]{./images/First_medical_X-ray_by_Wilhelm_Röntgen_of_his_wife_Anna_Bertha_Ludwig's_hand_-_18951222}%
-      \only<1>{\source{w.wiki/BHAN}{\ccPublicDomain}}%
-      \includegraphics<2>[height=\imageheight]{./images/nbla_294282}%
-      \only<2>{\sourcelink{https://repository.aip.org/node/121569}{AIP Emilio Segrè Visual Archives, Physics Today Collection}{}}%
-      \includegraphics<3>[width=\imagewidth]{./images/large_b990545.jpg}%
-      \only<3>{\sourcelink{https://collection.sciencemuseumgroup.org.uk/objects/co134790/}{Science Museum Group Collection Online}{\ccbync}}%
-      \only<4>{%
-        \renewcommand{\imagewidth}{0.52\paperheight}% redefine imagewidth \only here so that we can use the simple way to draw a scale bar. 0.52 is an empirically found value
-        \pgfmathsetlength{\imagescale}{\imagewidth/1055}%
-        \def\x{652}% scalebar-x starting at golden ratio of image width of 1055px = 652
-        \def\y{1328}% scalebar-y at 90% of image height of 1476px = 1328
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/first_ct_image}};
-          % 633.730px = 160.00000004mm -> 100px = 25247.344um -> 1.980px = 500um, 0.396px = 100um
-          %\draw[|-|,blue,thick] (224,832) -- (858,826) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{160.00000004}{\milli\meter} (634px) TEMPORARY!};
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+198.0,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
-        \end{tikzpicture}%
-      }%
-      \only<4>{\sourcecite{Beckmann2006}{Figure 5}}%
-      \includegraphics<5>[height=\imageheight]{./images/US3940625-drawings-page-2}%
-      \only<5>{\sourcecite{US3940625A}{p.~2}}%
-      \includegraphics<6>[width=\imagewidth]{./images/History_Generation1}%
-      \only<6>{\sourcecite{Hsieh2003}{Figure 1.12}}%
-      \includegraphics<7>[width=\imagewidth]{./images/History_Generation2}%
-      \only<7>{\sourcecite{Hsieh2003}{Figure 1.13}}%
-      \includegraphics<8>[width=\imagewidth]{./images/History_Generation3}%
-      \only<8>{\sourcecite{Hsieh2003}{Figure 1.14}}%
-      %\end{overlayarea}
-    \end{column}
-  \end{columns}
-  \note<1|handout:1>{I was unable to find conclusive information on the voxel size of the first CT image.
-    My head is approximately \qty{16}{\centi\meter} wide.
-    I counted 47 voxels across the head in the image.
+    \frametitle<1>{History}
+    \frametitle<2->{CT History}
+    \begin{columns}
+        \begin{column}{0.49\linewidth}
+            \begin{itemize}
+                \item 1895: Wilhelm Conrad Röntgen discovers X-rays
+                \item<2-> \citeyear{Cormack1963}:~\citeauthor{Cormack1963} used a collimated \ce{^{60}Co} source and a Geiger counter as a detector~\cite{Cormack1963}%
+                \item<3-> \citeyear{Hounsfield1976a}~\citeauthor{Hounsfield1976a} worked on first clinical scanner~\cite{Hounsfield1976a}%
+                \item<5-> Nobel Prize in 1979, jointly for Allan Cormack and Godfrey Hounsfield
+                \item<6-> CT scanner generations
+                    \begin{itemize}
+                        \item<6-> First generation
+                        \item<7-> Second generation
+                        \item<8> Third generation
+                    \end{itemize}
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.49\linewidth}
+            \centering%
+            %\begin{overlayarea}{\linewidth}{\imageareaheight}
+            \includegraphics<1>[height=\imageheight]{./images/First_medical_X-ray_by_Wilhelm_Röntgen_of_his_wife_Anna_Bertha_Ludwig's_hand_-_18951222}%
+            \only<1>{\source{w.wiki/BHAN}{\ccPublicDomain}}%
+            \includegraphics<2>[height=\imageheight]{./images/nbla_294282}%
+            \only<2>{\sourcelink{https://repository.aip.org/node/121569}{AIP Emilio Segrè Visual Archives, Physics Today Collection}{}}%
+            \includegraphics<3>[width=\imagewidth]{./images/large_b990545.jpg}%
+            \only<3>{\sourcelink{https://collection.sciencemuseumgroup.org.uk/objects/co134790/}{Science Museum Group Collection Online}{\ccbync}}%
+            \only<4>{%
+                \renewcommand{\imagewidth}{0.52\paperheight}% redefine imagewidth \only here so that we can use the simple way to draw a scale bar. 0.52 is an empirically found value
+                \pgfmathsetlength{\imagescale}{\imagewidth/1055}%
+                \def\x{652}% scalebar-x starting at golden ratio of image width of 1055px = 652
+                \def\y{1328}% scalebar-y at 90% of image height of 1476px = 1328
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/first_ct_image}};
+                    % 633.730px = 160.00000004mm -> 100px = 25247.344um -> 1.980px = 500um, 0.396px = 100um
+                    %\draw[|-|,blue,thick] (224,832) -- (858,826) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{160.00000004}{\milli\meter} (634px) TEMPORARY!};
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+198.0,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
+                \end{tikzpicture}%
+            }%
+            \only<4>{\sourcecite{Beckmann2006}{Figure 5}}%
+            \includegraphics<5>[height=\imageheight]{./images/US3940625-drawings-page-2}%
+            \only<5>{\sourcecite{US3940625A}{p.~2}}%
+            \includegraphics<6>[width=\imagewidth]{./images/History_Generation1}%
+            \only<6>{\sourcecite{Hsieh2003}{Figure 1.12}}%
+            \includegraphics<7>[width=\imagewidth]{./images/History_Generation2}%
+            \only<7>{\sourcecite{Hsieh2003}{Figure 1.13}}%
+            \includegraphics<8>[width=\imagewidth]{./images/History_Generation3}%
+            \only<8>{\sourcecite{Hsieh2003}{Figure 1.14}}%
+            %\end{overlayarea}
+        \end{column}
+    \end{columns}
+    \note<1|handout:1>{I was unable to find conclusive information on the voxel size of the first CT image.
+        My head is approximately \qty{16}{\centi\meter} wide.
+        I counted 47 voxels across the head in the image.
     This gives a voxel size of \qty{3.4}{\milli\meter} per voxel.}
-  \note<4|handout:4>{Cone-beam MicroCT: A major development was the introduction of cone-beam microCT, which uses a cone-shaped X-ray beam and a flat-panel detector, allowing for faster image acquisition and higher resolution.
-    In the late 1990s, Dr.\ Yoshinori Arai in Japan and Dr.\ Piero Mozzo in Italy independently developed Cone Beam Computed Tomography for oral and maxillofacial radiology.
+    \note<4|handout:4>{Cone-beam MicroCT: A major development was the introduction of cone-beam microCT, which uses a cone-shaped X-ray beam and a flat-panel detector, allowing for faster image acquisition and higher resolution.
+        In the late 1990s, Dr.\ Yoshinori Arai in Japan and Dr.\ Piero Mozzo in Italy independently developed Cone Beam Computed Tomography for oral and maxillofacial radiology.
     The first commercial system (the NewTom 9000) was introduced in the European market in 1996 and into the US market in 2001, by Italian company Quantitative Radiology.}
 \end{frame}
 \renewcommand{\imagewidth}{\standardimagewidth}
 
 \begin{frame}[allowframebreaks]
-  \frametitle{\uct{} History}
-  \begin{itemize}
-    \item X-ray computed tomography began to replace analog focal plane tomography in the early 1970s~\cite{Lin2019}
-    \item Non-medical use in the late 1970s, for detection of internal defects in fabricated parts and equipment
-    \item Lee Feldkamp~\cite{Feldkamp1984} developed an early laboratory microCT system by assembling a micro-focus cone beam x-ray source, specimen holder and stages, and an image intensifier at Ford Motor Company’s Scientific Research Laboratory to nondestructively detect damage in ceramic manufactured automobile parts
-    \item Feldkamp met with scientists at Henry Ford Hospital and University of Michigan interested in understanding the relationship between the microstructure and biomechanical function of trabecular bone to study osteoporotic fractures~\cite{Feldkamp1983}
-      \pagebreak
-    \item \uct{} was first reported in the 1980s, for scanning gemstones
-    \item Early 1990s: Manufacturers like SkyScan and Scanco Medical made \uct{} systems commercially available
-    \item Today: Nondestructive imaging for quantifying the (micro)structure of (organic) materials
-      \begin{itemize}
-        \item Mineralized bone tissue and the relationships between the mechanical behavior of bone and its structural and compositional properties
-        \item Teeth and their internal details
-        \item Tissues, small animals, and medical devices like stents and implants
-        \item Soft tissues and vasculature using radio-opaque contrast agents
-        \item Characterization of anatomical details in high resolution
-      \end{itemize}
-    \item \(\approx\)2500 \uct{} systems are in use worldwide with over 1000 publications annually
-  \end{itemize}
+    \frametitle{\uct{} History}
+    \begin{itemize}
+        \item X-ray computed tomography began to replace analog focal plane tomography in the early 1970s~\cite{Lin2019}
+        \item Non-medical use in the late 1970s, for detection of internal defects in fabricated parts and equipment
+        \item Lee Feldkamp~\cite{Feldkamp1984} developed an early laboratory microCT system by assembling a micro-focus cone beam x-ray source, specimen holder and stages, and an image intensifier at Ford Motor Company’s Scientific Research Laboratory to nondestructively detect damage in ceramic manufactured automobile parts
+        \item Feldkamp met with scientists at Henry Ford Hospital and University of Michigan interested in understanding the relationship between the microstructure and biomechanical function of trabecular bone to study osteoporotic fractures~\cite{Feldkamp1983}
+            \pagebreak
+        \item \uct{} was first reported in the 1980s, for scanning gemstones
+        \item Early 1990s: Manufacturers like SkyScan and Scanco Medical made \uct{} systems commercially available
+        \item Today: Nondestructive imaging for quantifying the (micro)structure of (organic) materials
+            \begin{itemize}
+                \item Mineralized bone tissue and the relationships between the mechanical behavior of bone and its structural and compositional properties
+                \item Teeth and their internal details
+                \item Tissues, small animals, and medical devices like stents and implants
+                \item Soft tissues and vasculature using radio-opaque contrast agents
+                \item Characterization of anatomical details in high resolution
+            \end{itemize}
+        \item \(\approx\)2500 \uct{} systems are in use worldwide with over 1000 publications annually
+    \end{itemize}
 \end{frame}
 
 \begin{frame}
-  \frametitle{Why \uct?}
-  \begin{columns}
-    \begin{column}{0.49\linewidth}% deliberately a bit smaller here, so that the images do not touch
-      \centering%
-      % https://www.cancerimagingarchive.net/nbia-search/?saved-cart=nbia-76761575299081509
-      \only<1-4|handout:1-4>{%
-        \pgfmathsetlength{\imagescale}{\imagewidth/512}%
-        \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
-        \def\y{361}% scalebar-y at 90% of image height of 401px = 361
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
-          % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
-          %\draw[|-|,blue,thick] (0,200) -- (512,200) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{250.0096}{\milli\meter} (512px) TEMPORARY!};
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
-        \end{tikzpicture}%
-      }%
-      \only<5|handout:0>{%
-        \pgfmathsetlength{\imagescale}{\imagewidth/512}%
-        \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
-        \def\y{361}% scalebar-y at 90% of image height of 401px = 361
-        \def\mag{5}% magnification of inset
-        \def\size{100}% size of inset
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale,spy using outlines={rectangle,magnification=\mag,size=\size,connect spies}]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
-          \spy [red] on (102,342) in node at (256,201) [anchor=center];
-          % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
-        \end{tikzpicture}%
-      }%
-      \only<6|handout:5>{%
-        \renewcommand{\imagewidth}{0.1554\linewidth}% redefine the width only locally
-        \pgfmathsetlength{\imagescale}{\imagewidth/512}%
-        \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
-        \def\y{361}% scalebar-y at 90% of image height of 401px = 361
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
-          % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
-        \end{tikzpicture}%
-      }%
-      \sourcecite{Clark2013}{Subject \emph{C3L-02465}}
-    \end{column}%
-    \begin{column}{0.49\linewidth}% deliberately a bit smaller here, so that the images do not touch
-      \centering%
-      \only<1|handout:1>{%
-        \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
-        \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
-        \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse}};
-          % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
-          %\draw[|-|,blue,thick] (0,746) -- (3295,746) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{26.2282}{\milli\meter} (3295px) TEMPORARY!};
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
-        \end{tikzpicture}%
-      }%
-      \only<2|handout:2>{%
-        \renewcommand{\imagewidth}{0.1\columnwidth}%
-        \pgfmathsetlength{\imagescale}{\imagewidth/54}%
-        \def\x{33}% scalebar-x starting at golden ratio of image width of 54px = 33
-        \def\y{22}% scalebar-y at 90% of image height of 24px = 22
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse_488umppx}};
-          % 54.000px = 26.3682mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
-          %\draw[|-|,blue,thick] (0,12) -- (54,12) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{26.3682}{\milli\meter} (54px) TEMPORARY!};
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
-          %\draw[color=red, anchor=south west] (0,24) node [fill=white, semitransparent] {Legend} node {Legend};
-        \end{tikzpicture}%
-      }%
-      \only<3|handout:3>{%
-        \renewcommand{\imagewidth}{\columnwidth}%
-        \pgfmathsetlength{\imagescale}{\imagewidth/54}%
-        \def\x{33}% scalebar-x starting at golden ratio of image width of 54px = 33
-        \def\y{22}% scalebar-y at 90% of image height of 24px = 22
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse_488umppx}};
-          % 54.000px = 26.3682mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
-          %\draw[|-|,blue,thick] (0,12) -- (54,12) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{26.3682}{\milli\meter} (54px) TEMPORARY!};
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+10.24,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
-          %\draw[color=red, anchor=south west] (0,24) node [fill=white, semitransparent] {Legend} node {Legend};
-        \end{tikzpicture}%
-      }%
-      \only<4|handout:4>{%
-        \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
-        \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
-        \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse}};
-          % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
-        \end{tikzpicture}%
-      }%
-      \only<5|handout:0>{%
-        \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
-        \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
-        \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
-        \def\mag{5}% magnification of inset
-        \def\size{100}% size of inset
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale,spy using outlines={rectangle,magnification=\mag,size=\size,connect spies}]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse}};
-          \spy [red] on (352,1116) in node at (1648,746) [anchor=center];
-          % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
-        \end{tikzpicture}%
-      }%
-      \only<6|handout:5>{%
-        \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
-        \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
-        \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
-        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-          \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse}};
-          % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
-          \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
-        \end{tikzpicture}%
-      }%
-    \end{column}
-  \end{columns}
-  \note<1|handout:1>{The human head scan was downloaded from the \href{https://www.cancerimagingarchive.net}{Cancer Imaging Archive}.
-    We loaded the DICOM slices in Fiji, resliced it to show it from the side and then used it to generate an MIP\@.
-    According to the DICOM tags, the voxel size is \qtyproduct{0.4883 x 0.4883 x 0.625}{\milli\meter\cubed}, the image size is \numproduct{512 x 512} pixels.
-    The mouse head is the same as shown in the early animation.
-    The files from the early animation were resized 0.25 times; here we used the original dataset (Mouse1265\_Skull\_Gaby\_TKI\_7\_96um\_Al05\_2K) for a reslice and the generation of the MIP\@.
+    \frametitle{Why \uct?}
+    \begin{columns}
+        \begin{column}{0.49\linewidth}% deliberately a bit smaller here, so that the images do not touch
+            \centering%
+            % https://www.cancerimagingarchive.net/nbia-search/?saved-cart=nbia-76761575299081509
+            \only<1-4|handout:1-4>{%
+                \pgfmathsetlength{\imagescale}{\imagewidth/512}%
+                \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
+                \def\y{361}% scalebar-y at 90% of image height of 401px = 361
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
+                    % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
+                    %\draw[|-|,blue,thick] (0,200) -- (512,200) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{250.0096}{\milli\meter} (512px) TEMPORARY!};
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
+                \end{tikzpicture}%
+            }%
+            \only<5|handout:0>{%
+                \pgfmathsetlength{\imagescale}{\imagewidth/512}%
+                \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
+                \def\y{361}% scalebar-y at 90% of image height of 401px = 361
+                \def\mag{5}% magnification of inset
+                \def\size{100}% size of inset
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale,spy using outlines={rectangle,magnification=\mag,size=\size,connect spies}]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
+                    \spy [red] on (102,342) in node at (256,201) [anchor=center];
+                    % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
+                \end{tikzpicture}%
+            }%
+            \only<6|handout:5>{%
+                \renewcommand{\imagewidth}{0.1554\linewidth}% redefine the width only locally
+                \pgfmathsetlength{\imagescale}{\imagewidth/512}%
+                \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
+                \def\y{361}% scalebar-y at 90% of image height of 401px = 361
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
+                    % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
+                \end{tikzpicture}%
+            }%
+            \sourcecite{Clark2013}{Subject \emph{C3L-02465}}
+        \end{column}%
+        \begin{column}{0.49\linewidth}% deliberately a bit smaller here, so that the images do not touch
+            \centering%
+            \only<1|handout:1>{%
+                \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
+                \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
+                \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse}};
+                    % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
+                    %\draw[|-|,blue,thick] (0,746) -- (3295,746) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{26.2282}{\milli\meter} (3295px) TEMPORARY!};
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
+                \end{tikzpicture}%
+            }%
+            \only<2|handout:2>{%
+                \renewcommand{\imagewidth}{0.1\columnwidth}%
+                \pgfmathsetlength{\imagescale}{\imagewidth/54}%
+                \def\x{33}% scalebar-x starting at golden ratio of image width of 54px = 33
+                \def\y{22}% scalebar-y at 90% of image height of 24px = 22
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse_488umppx}};
+                    % 54.000px = 26.3682mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
+                    %\draw[|-|,blue,thick] (0,12) -- (54,12) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{26.3682}{\milli\meter} (54px) TEMPORARY!};
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
+                    %\draw[color=red, anchor=south west] (0,24) node [fill=white, semitransparent] {Legend} node {Legend};
+                \end{tikzpicture}%
+            }%
+            \only<3|handout:3>{%
+                \renewcommand{\imagewidth}{\columnwidth}%
+                \pgfmathsetlength{\imagescale}{\imagewidth/54}%
+                \def\x{33}% scalebar-x starting at golden ratio of image width of 54px = 33
+                \def\y{22}% scalebar-y at 90% of image height of 24px = 22
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse_488umppx}};
+                    % 54.000px = 26.3682mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
+                    %\draw[|-|,blue,thick] (0,12) -- (54,12) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{26.3682}{\milli\meter} (54px) TEMPORARY!};
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+10.24,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
+                    %\draw[color=red, anchor=south west] (0,24) node [fill=white, semitransparent] {Legend} node {Legend};
+                \end{tikzpicture}%
+            }%
+            \only<4|handout:4>{%
+                \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
+                \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
+                \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse}};
+                    % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
+                \end{tikzpicture}%
+            }%
+            \only<5|handout:0>{%
+                \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
+                \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
+                \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
+                \def\mag{5}% magnification of inset
+                \def\size{100}% size of inset
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale,spy using outlines={rectangle,magnification=\mag,size=\size,connect spies}]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse}};
+                    \spy [red] on (352,1116) in node at (1648,746) [anchor=center];
+                    % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
+                \end{tikzpicture}%
+            }%
+            \only<6|handout:5>{%
+                \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
+                \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
+                \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
+                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_mouse}};
+                    % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
+                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
+                \end{tikzpicture}%
+            }%
+        \end{column}
+    \end{columns}
+    \note<1|handout:1>{The human head scan was downloaded from the \href{https://www.cancerimagingarchive.net}{Cancer Imaging Archive}.
+        We loaded the DICOM slices in Fiji, resliced it to show it from the side and then used it to generate an MIP\@.
+        According to the DICOM tags, the voxel size is \qtyproduct{0.4883 x 0.4883 x 0.625}{\milli\meter\cubed}, the image size is \numproduct{512 x 512} pixels.
+        The mouse head is the same as shown in the early animation.
+        The files from the early animation were resized 0.25 times; here we used the original dataset (Mouse1265\_Skull\_Gaby\_TKI\_7\_96um\_Al05\_2K) for a reslice and the generation of the MIP\@.
     The voxel size of the original data is \qty{7.96}{\micro\meter}, the image size is \numproduct{3295 x 1492} pixels.}
 \end{frame}
 \renewcommand{\imagewidth}{\standardimagewidth}
 
 \begin{frame}
-  \frametitle{Maximum intensity projection}
-  \centering
-  % Download Guillaumes presentation from https://ilias.unibe.ch/goto_ilias3_unibe_sess_3022928.html
-  % Export the PDF from https://ilias.unibe.ch/ilias.php?baseClass=ilLinkResourceHandlerGUI&ref_id=3196885&cmd=calldirectlink
-  % Then `pdfseparate Fundamentals_image_processing_2024.pdf Fundamentals_image_processing_2024-%03d.pdf` and copy relevant slide images to here
-  % In 2025, the content of the relevant slides has not changes, it's just different page numbers :)
-  \only<1|handout:0>{%
-    \citeslide{./images/Fundamentals_image_processing_2024-021}{https://ilias.unibe.ch/go/sess/3400760}{Fundamentals of Digital Image Processing}{Guillaume Witz}{22}%
-  }%
-  \only<2|handout:1>{%
-    \citeslide{./images/Fundamentals_image_processing_2024-023}{https://ilias.unibe.ch/go/sess/3400760}{Fundamentals of Digital Image Processing}{Guillaume Witz}{24}%
-  }%
+    \frametitle{Maximum intensity projection}
+    \centering
+    % Download Guillaumes presentation from https://ilias.unibe.ch/goto_ilias3_unibe_sess_3022928.html
+    % Export the PDF from https://ilias.unibe.ch/ilias.php?baseClass=ilLinkResourceHandlerGUI&ref_id=3196885&cmd=calldirectlink
+    % Then `pdfseparate Fundamentals_image_processing_2024.pdf Fundamentals_image_processing_2024-%03d.pdf` and copy relevant slide images to here
+    % In 2025, the content of the relevant slides has not changes, it's just different page numbers :)
+    \only<1|handout:0>{%
+        \citeslide{./images/Fundamentals_image_processing_2024-021}{https://ilias.unibe.ch/go/sess/3400760}{Fundamentals of Digital Image Processing}{Guillaume Witz}{22}%
+    }%
+    \only<2|handout:1>{%
+        \citeslide{./images/Fundamentals_image_processing_2024-023}{https://ilias.unibe.ch/go/sess/3400760}{Fundamentals of Digital Image Processing}{Guillaume Witz}{24}%
+    }%
 \end{frame}
 
 \subsection{Tomography today}
 \begin{frame}
-  \frametitle{Machinery}
-  \begin{columns}
-    \begin{column}{0.5\linewidth}%
-      \begin{itemize}%
-        \item<1-> Hospital CT%
-          \begin{itemize}%
-            \item Voxel size around \qty{0.5}{\milli\meter}%
-          \end{itemize}%
-        \item<2-> Lab/Desktop CT%
-          \begin{itemize}%
-            \item Voxel size around \qty{7}{\micro\meter} (\emph{in vivo})%
-            \item Voxel size around \qty{0.5}{\micro\meter} (\emph{ex vivo})%
-          \end{itemize}%
-        \item<4-> Synchrotron CT%
-          \begin{itemize}%
-            \item Voxel size down to \href{https://www.psi.ch/en/sls/tomcat/detectors}{\qty{160}{\nano\meter}}%
-          \end{itemize}%
-      \end{itemize}%
-    \end{column}%
-    \begin{column}{0.5\linewidth}%
-      \centering%
-      \includegraphics<1|handout:1>[width=\imagewidth]{./images/24324062640_751e011e1a_o}%
-      \only<1|handout:1>{\source{flic.kr/p/D4rbom}{\ccbyncsa}}%
-      \includegraphics<2|handout:2>[height=\imageheight]{./images/9459311320_516179207a_o}%
-      \only<2|handout:2>{\source{flic.kr/p/fpTrGu}{\ccbysa}}%
-      \includegraphics<3|handout:3>[width=\imagewidth]{./images/1272}%
-      \only<3|handout:3>{\source{bruker.com/skyscan1272}{}}%
-      \includegraphics<4|handout:4>[width=\imagewidth]{./images/4563733710_f632792416_b}%
-      \only<4|handout:4>{\source{flic.kr/p/7Xhk2Y}{\ccbync}}%
-      %trim={<left> <lower> <right> <upper>}
-      \includegraphics<5|handout:0>[trim={430 0 290 0},clip,width=\imagewidth]{./images/4563733710_f632792416_b}%
-      \only<5|handout:0>{\source{flic.kr/p/7Xhk2Y}{\ccbync}}%
-    \end{column}%
-  \end{columns}%
-  \note<1|handout:1>{Fan beam \textrightarrow{} Bruker and other \uct{} machines\newline
-    Parallel beam \textrightarrow{} TOMCAT et al.\newline
+    \frametitle{Machinery}
+    \begin{columns}
+        \begin{column}{0.5\linewidth}%
+            \begin{itemize}%
+                \item<1-> Hospital CT%
+                    \begin{itemize}%
+                        \item Voxel size around \qty{0.5}{\milli\meter}%
+                    \end{itemize}%
+                \item<2-> Lab/Desktop CT%
+                    \begin{itemize}%
+                        \item Voxel size around \qty{7}{\micro\meter} (\emph{in vivo})%
+                        \item Voxel size around \qty{0.5}{\micro\meter} (\emph{ex vivo})%
+                    \end{itemize}%
+                \item<4-> Synchrotron CT%
+                    \begin{itemize}%
+                        \item Voxel size down to \href{https://www.psi.ch/en/sls/tomcat/detectors}{\qty{160}{\nano\meter}}%
+                    \end{itemize}%
+            \end{itemize}%
+        \end{column}%
+        \begin{column}{0.5\linewidth}%
+            \centering%
+            \includegraphics<1|handout:1>[width=\imagewidth]{./images/24324062640_751e011e1a_o}%
+            \only<1|handout:1>{\source{flic.kr/p/D4rbom}{\ccbyncsa}}%
+            \includegraphics<2|handout:2>[height=\imageheight]{./images/9459311320_516179207a_o}%
+            \only<2|handout:2>{\source{flic.kr/p/fpTrGu}{\ccbysa}}%
+            \includegraphics<3|handout:3>[width=\imagewidth]{./images/1272}%
+            \only<3|handout:3>{\source{bruker.com/skyscan1272}{}}%
+            \includegraphics<4|handout:4>[width=\imagewidth]{./images/4563733710_f632792416_b}%
+            \only<4|handout:4>{\source{flic.kr/p/7Xhk2Y}{\ccbync}}%
+            %trim={<left> <lower> <right> <upper>}
+            \includegraphics<5|handout:0>[trim={430 0 290 0},clip,width=\imagewidth]{./images/4563733710_f632792416_b}%
+            \only<5|handout:0>{\source{flic.kr/p/7Xhk2Y}{\ccbync}}%
+        \end{column}%
+    \end{columns}%
+    \note<1|handout:1>{Fan beam \textrightarrow{} Bruker and other \uct{} machines\newline
+        Parallel beam \textrightarrow{} TOMCAT et al.\newline
     Helical/spiral CT/multislice CT \textrightarrow{} Hospitals}
 \end{frame}
 
 \begin{frame}
-  \frametitle{Examples}
-  \centering%
-  \only<1|handout:1>{%
-    \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
-    \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
-    \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
-    \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-      \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/Mouse1265_resliced_MIP500um}};
-      % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
-      %\draw[|-|,blue,thick] (0,746) -- (3295,746) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{26.2282}{\milli\meter} (3295px) TEMPORARY!};
-      \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
-    \end{tikzpicture}%
-  }%
-  \renewcommand{\imagewidth}{0.6\linewidth}%
-  \only<2-3|handout:2>{%
-    \pgfmathsetlength{\imagescale}{\imagewidth/1688}%
-    \def\x{1043}% scalebar-x starting at golden ratio of image width of 1688px = 1043
-    \def\y{1103}% scalebar-y at 90% of image height of 1226px = 1103
-  }%
-  \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-    \only<2|handout:2>{%
-      \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/2844_right_post_8um_360_FP_AlCu_reslice_555}};
+    \frametitle{Examples}
+    \centering%
+    \only<1|handout:1>{%
+        \pgfmathsetlength{\imagescale}{\imagewidth/3295}%
+        \def\x{2036}% scalebar-x starting at golden ratio of image width of 3295px = 2036
+        \def\y{1343}% scalebar-y at 90% of image height of 1492px = 1343
+        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+            \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/Mouse1265_resliced_MIP500um}};
+            % 3295.000px = 26.2282mm -> 100px = 796.000um -> 62.814px = 500um, 12.563px = 100um
+            %\draw[|-|,blue,thick] (0,746) -- (3295,746) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{26.2282}{\milli\meter} (3295px) TEMPORARY!};
+            \draw[|-|,white,shadowed] (\x,\y) -- (\x+628.14,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
+        \end{tikzpicture}%
     }%
-    \only<3|handout:0>{%
-      \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/2844_right_post_8um_360_FP_AlCu_reslice_555_log}};
-    }%
-    % 2301.000px = 11.505mm -> 100px = 500.000um -> 100.000px = 500um, 20.000px = 100um
-    %\draw[|-|,blue,thick] (0,953) -- (2301,953) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{11.505}{\milli\meter} (2301px) TEMPORARY!};
+    \renewcommand{\imagewidth}{0.6\linewidth}%
     \only<2-3|handout:2>{%
-      % 1688.000px = 13.504607680000001mm -> 100px = 800.036um -> 62.497px = 500um, 12.499px = 100um
-      % \draw[|-|,blue,thick] (0,613) -- (1688,613) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\SI{13.5}{\milli\meter} (1688px) TEMPORARY!};
-      \draw[|-|,white,thick,shadowed] (\x,\y) -- (\x+62.497+62.497+62.497+62.497+62.497,\y) node [midway,above] {\shadowtext{\SI{2.5}{\milli\meter}}};
-      %\draw[color=red, anchor=south west] (0,1226) node [fill=white, semitransparent] {Legend} node {Legend};
+        \pgfmathsetlength{\imagescale}{\imagewidth/1688}%
+        \def\x{1043}% scalebar-x starting at golden ratio of image width of 1688px = 1043
+        \def\y{1103}% scalebar-y at 90% of image height of 1226px = 1103
     }%
-  \end{tikzpicture}%
-  \only<4|handout:3>{%
-    \pgfmathsetlength{\imagescale}{\imagewidth/387}%
-    \def\x{239}% scalebar-x starting at golden ratio of image width of 387px = 239
-    \def\y{279}% scalebar-y at 90% of image height of 310px = 279
     \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-      \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./movies/diancta/Diancta_rec00000666}};
-      % 387.000px = 2.9025mm -> 100px = 750.000um -> 66.667px = 500um, 13.333px = 100um
-      %\draw[|-|,blue,thick] (0,155) -- (387,155) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{2.9025}{\milli\meter} (387px) TEMPORARY!};
-      \draw[|-|,white,shadowed] (\x,\y) -- (\x+66.667,\y) node [midway,above] {\shadowtext{\qty{500}{\micro\meter}}};
+        \only<2|handout:2>{%
+            \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/2844_right_post_8um_360_FP_AlCu_reslice_555}};
+        }%
+        \only<3|handout:0>{%
+            \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/2844_right_post_8um_360_FP_AlCu_reslice_555_log}};
+        }%
+        % 2301.000px = 11.505mm -> 100px = 500.000um -> 100.000px = 500um, 20.000px = 100um
+        %\draw[|-|,blue,thick] (0,953) -- (2301,953) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{11.505}{\milli\meter} (2301px) TEMPORARY!};
+        \only<2-3|handout:2>{%
+            % 1688.000px = 13.504607680000001mm -> 100px = 800.036um -> 62.497px = 500um, 12.499px = 100um
+            % \draw[|-|,blue,thick] (0,613) -- (1688,613) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\SI{13.5}{\milli\meter} (1688px) TEMPORARY!};
+            \draw[|-|,white,thick,shadowed] (\x,\y) -- (\x+62.497+62.497+62.497+62.497+62.497,\y) node [midway,above] {\shadowtext{\SI{2.5}{\milli\meter}}};
+            %\draw[color=red, anchor=south west] (0,1226) node [fill=white, semitransparent] {Legend} node {Legend};
+        }%
     \end{tikzpicture}%
-    \sourcecite{Bochud2021}{\emph{Diancta phoenīx}}%
-  }%
-  \only<5|handout:0>{%
-    \animategraphics[autoplay,palindrome,width=0.6\linewidth,every=\everyframe]{24}{./movies/diancta/Diancta_rec00000}{565}{904}%
-    \sourcecite{Bochud2021}{\emph{Diancta phoenīx}}%
-  }%
-  \renewcommand{\imagewidth}{0.5\linewidth}%
-  \only<6|handout:4>{%
-    \pgfmathsetlength{\imagescale}{\imagewidth/1224}%
-    \def\x{756}% scalebar-x starting at golden ratio of image width of 1224px = 756
-    \def\y{1102}% scalebar-y at 90% of image height of 1224px = 1102
-    \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-      \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/Toothpick_rec00000555}};
-      % 1224.000px = 2.754mm -> 100px = 225.000um -> 222.222px = 500um, 44.444px = 100um
-      %\draw[|-|,blue,thick] (0,612) -- (1224,612) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{2.754}{\milli\meter} (1224px) TEMPORARY!};
-      \draw[|-|,white,shadowed] (\x,\y) -- (\x+222.222,\y) node [midway,above] {\shadowtext{\qty{500}{\micro\meter}}};
-    \end{tikzpicture}%
-  }%
-  \renewcommand{\imagewidth}{0.65\linewidth}%
-  \only<7|handout:5>{%
-    \pgfmathsetlength{\imagescale}{\imagewidth/708}%
-    \def\x{438}% scalebar-x starting at golden ratio of image width of 708px = 438
-    \def\y{463}% scalebar-y at 90% of image height of 514px = 463
-    \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-      \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/KP-TNIKWT2_rec_reslice_MIP500um}};
-      % 708.000px = 15.292800000000002mm -> 100px = 2160.000um -> 23.148px = 500um, 4.630px = 100um
-      %\draw[|-|,blue,thick] (0,257) -- (708,257) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{15.292800000000002}{\milli\meter} (708px) TEMPORARY!};
-      \draw[|-|,white,shadowed] (\x,\y) -- (\x+46.3+46.3+46.3+46.3+46.3,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
-    \end{tikzpicture}%
-  }%
+    \only<4|handout:3>{%
+        \pgfmathsetlength{\imagescale}{\imagewidth/387}%
+        \def\x{239}% scalebar-x starting at golden ratio of image width of 387px = 239
+        \def\y{279}% scalebar-y at 90% of image height of 310px = 279
+        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+            \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./movies/diancta/Diancta_rec00000666}};
+            % 387.000px = 2.9025mm -> 100px = 750.000um -> 66.667px = 500um, 13.333px = 100um
+            %\draw[|-|,blue,thick] (0,155) -- (387,155) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{2.9025}{\milli\meter} (387px) TEMPORARY!};
+            \draw[|-|,white,shadowed] (\x,\y) -- (\x+66.667,\y) node [midway,above] {\shadowtext{\qty{500}{\micro\meter}}};
+        \end{tikzpicture}%
+        \sourcecite{Bochud2021}{\emph{Diancta phoenīx}}%
+    }%
+    \only<5|handout:0>{%
+        \animategraphics[autoplay,palindrome,width=0.6\linewidth,every=\everyframe]{24}{./movies/diancta/Diancta_rec00000}{565}{904}%
+        \sourcecite{Bochud2021}{\emph{Diancta phoenīx}}%
+    }%
+    \renewcommand{\imagewidth}{0.5\linewidth}%
+    \only<6|handout:4>{%
+        \pgfmathsetlength{\imagescale}{\imagewidth/1224}%
+        \def\x{756}% scalebar-x starting at golden ratio of image width of 1224px = 756
+        \def\y{1102}% scalebar-y at 90% of image height of 1224px = 1102
+        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+            \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/Toothpick_rec00000555}};
+            % 1224.000px = 2.754mm -> 100px = 225.000um -> 222.222px = 500um, 44.444px = 100um
+            %\draw[|-|,blue,thick] (0,612) -- (1224,612) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{2.754}{\milli\meter} (1224px) TEMPORARY!};
+            \draw[|-|,white,shadowed] (\x,\y) -- (\x+222.222,\y) node [midway,above] {\shadowtext{\qty{500}{\micro\meter}}};
+        \end{tikzpicture}%
+    }%
+    \renewcommand{\imagewidth}{0.65\linewidth}%
+    \only<7|handout:5>{%
+        \pgfmathsetlength{\imagescale}{\imagewidth/708}%
+        \def\x{438}% scalebar-x starting at golden ratio of image width of 708px = 438
+        \def\y{463}% scalebar-y at 90% of image height of 514px = 463
+        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+            \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/KP-TNIKWT2_rec_reslice_MIP500um}};
+            % 708.000px = 15.292800000000002mm -> 100px = 2160.000um -> 23.148px = 500um, 4.630px = 100um
+            %\draw[|-|,blue,thick] (0,257) -- (708,257) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{15.292800000000002}{\milli\meter} (708px) TEMPORARY!};
+            \draw[|-|,white,shadowed] (\x,\y) -- (\x+46.3+46.3+46.3+46.3+46.3,\y) node [midway,above] {\shadowtext{\qty{5}{\milli\meter}}};
+        \end{tikzpicture}%
+    }%
 \end{frame}
 \renewcommand{\imagewidth}{\standardimagewidth}% Reset imagewidth to standard
 
 \begin{frame}
-  \frametitle{What is happening?}
-  \begin{columns}
-    \begin{column}{0.5\linewidth}%
-      No matter what kind of machine, the basic principle is always
-      \begin{itemize}
-        \item an x-ray source
-        \item a sample
-        \item a detector
-      \end{itemize}
-    \end{column}%
-    \begin{column}{0.5\linewidth}%
-      \centering%
-      \includegraphics[width=\imagewidth]{./images/3D_Computed_Tomography}%
-      \source{w.wiki/7g3}{\ccbysa}%
-    \end{column}%
-  \end{columns}%
+    \frametitle{What is happening?}
+    \begin{columns}
+        \begin{column}{0.5\linewidth}%
+            No matter what kind of machine, the basic principle is always
+            \begin{itemize}
+                \item an x-ray source
+                \item a sample
+                \item a detector
+            \end{itemize}
+        \end{column}%
+        \begin{column}{0.5\linewidth}%
+            \centering%
+            \includegraphics[width=\imagewidth]{./images/3D_Computed_Tomography}%
+            \source{w.wiki/7g3}{\ccbysa}%
+        \end{column}%
+    \end{columns}%
 \end{frame}
 
 \begin{frame}
-  \frametitle{Machinery}
-  \begin{columns}
-    \begin{column}{0.5\textwidth}
-    \centering
-    \input{animations/classicCT}
-    \pause
-    \end{column}
-    \begin{column}{0.5\textwidth}
-    \centering
-      % "List" the LR, normal and HR animations in a weird order here, to display them logically side-by-side in the handout
-      \only<3|handout:1>{\input{animations/microCT_lr}}%
-      \only<1-2|handout:1>{\input{animations/microCT}}%
-      \only<4|handout:1>{\input{animations/microCT_hr}}%
-    \end{column}
-  \end{columns}
+    \frametitle{Machinery}
+    \begin{columns}
+        \begin{column}{0.5\textwidth}
+            \centering
+            \input{animations/classicCT}
+            \pause
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \centering
+            % "List" the LR, normal and HR animations in a weird order here, to display them logically side-by-side in the handout
+            \only<3|handout:1>{\input{animations/microCT_lr}}%
+            \only<1-2|handout:1>{\input{animations/microCT}}%
+            \only<4|handout:1>{\input{animations/microCT_hr}}%
+        \end{column}
+    \end{columns}
 \end{frame}
 
 \begin{frame}
-  \frametitle{Magnification}
-  \centering
-  % Download Michaels slides from https://ilias.unibe.ch/go/sess/3400754
-  % pdfseparate MiC\ physical\ basics.pdf MiC\ physical\ basics-%03d.pdf
-  \citeslide{./images/MiC physical basics-1-005}{https://ilias.unibe.ch/go/sess/3400754}{Magnification and Resolution –
-Laws of Physics for Microscopists}{Michael Jaeger}{5}%
+    \frametitle{Magnification}
+    \centering
+    % Download Michaels slides from https://ilias.unibe.ch/go/sess/3400754
+    % pdfseparate MiC\ physical\ basics.pdf MiC\ physical\ basics-%03d.pdf
+    \citeslide{./images/MiC physical basics-1-005}{https://ilias.unibe.ch/go/sess/3400754}{Magnification and Resolution –
+    Laws of Physics for Microscopists}{Michael Jaeger}{5}%
 \end{frame}
 
 \section{A scan, from \emph{getting started} to \emph{nice image}}
 \begin{frame}
-  \frametitle{Preparation}
-  \begin{itemize}
-    \item Study design
-    \item Sample preparation
-  \end{itemize}
+    \frametitle{Preparation}
+    \begin{itemize}
+        \item Study design
+        \item Sample preparation
+    \end{itemize}
 \end{frame}
 
 \begin{frame}[allowframebreaks]
-  \frametitle{Acquisition}
-  \centering%
-  % Movie frames generated with https://github.com/habi/Lecture.Microtomography/blob/master/Notebooks/FromProjectionsToReconstructions.ipynb
-  \mode<beamer>{\animategraphics[autoplay,loop,height=\imageheight,every=\everyframe]{24}{./movies/scan/projections/KP-TNIKWT02_360_projections_of_940_800_px_}{000}{313}}%
-  \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/projections/KP-TNIKWT02_360_projections_of_940_800_px_000}}%
-  % Movie downloaded from https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs, sligthly cropped in ImageJ, saved out and PNG images and piped through oxipng
-  \mode<beamer>{\animategraphics[autoplay,palindrome,height=\imageheight,every=\everyframe]{6}{./movies/scan/acquisition/TOMO_gif_CT_signed00}{00}{91}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
-  \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/acquisition/TOMO_gif_CT_signed0020}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
-  \framebreak
-  \begin{itemize}
-    \item A (micro-focus) x-ray source illuminates the object
-    \item The x-rays penetrate the sample and are attenuated
-    \item A scintillator converts the x-rays to visible light
-    \item A (planar) x-ray detector collects (magnified) projection images.
-    \item The projections are recorded on disk
-  \end{itemize}
+    \frametitle{Acquisition}
+    \centering%
+    % Movie frames generated with https://github.com/habi/Lecture.Microtomography/blob/master/Notebooks/FromProjectionsToReconstructions.ipynb
+    \mode<beamer>{\animategraphics[autoplay,loop,height=\imageheight,every=\everyframe]{24}{./movies/scan/projections/KP-TNIKWT02_360_projections_of_940_800_px_}{000}{313}}%
+    \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/projections/KP-TNIKWT02_360_projections_of_940_800_px_000}}%
+    % Movie downloaded from https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs, sligthly cropped in ImageJ, saved out and PNG images and piped through oxipng
+    \mode<beamer>{\animategraphics[autoplay,palindrome,height=\imageheight,every=\everyframe]{6}{./movies/scan/acquisition/TOMO_gif_CT_signed00}{00}{91}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
+    \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/acquisition/TOMO_gif_CT_signed0020}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
+    \framebreak
+    \begin{itemize}
+        \item A (micro-focus) x-ray source illuminates the object
+        \item The x-rays penetrate the sample and are attenuated
+        \item A scintillator converts the x-rays to visible light
+        \item A (planar) x-ray detector collects (magnified) projection images.
+        \item The projections are recorded on disk
+    \end{itemize}
 \end{frame}
 
 \begin{frame}[allowframebreaks]
-  \frametitle{Reconstructions}
-  \centering%
-  % Movie downloaded from https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs, sligthly cropped in ImageJ, saved out and PNG images and piped through oxipng
-  \mode<beamer>{\animategraphics[autoplay,palindrome,height=\imageheight,every=\everyframe]{3}{./movies/scan/sinogram/TOMO_FBP_gif_CT_signed00}{00}{61}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
-  \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/sinogram/TOMO_FBP_gif_CT_signed0055}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
-  \mode<beamer>{\animategraphics[autoplay,palindrome,height=\imageheight,every=\everyframe]{24}{./movies/scan/reconstructions/KP-TNIKWT02_360_reconstructions_of_552_800_px_}{000}{277}}%
-  \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/reconstructions/KP-TNIKWT02_360_reconstructions_of_552_800_px_100}}%
-  \begin{itemize}
-    \item Based on hundreds of angular views acquired while the object rotates, a computer synthesizes a stack of virtual cross section slices through the object.
-    \item Radon Transformation
-    \item Filtered back projection
-    \item Cone beam reconstruction~\cite{Feldkamp1984}
-    \item Corrections (beam hardening, etc.)
-    \item Writing to stack
-  \end{itemize}
+    \frametitle{Reconstructions}
+    \centering%
+    % Movie downloaded from https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs, sligthly cropped in ImageJ, saved out and PNG images and piped through oxipng
+    \mode<beamer>{\animategraphics[autoplay,palindrome,height=\imageheight,every=\everyframe]{3}{./movies/scan/sinogram/TOMO_FBP_gif_CT_signed00}{00}{61}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
+    \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/sinogram/TOMO_FBP_gif_CT_signed0055}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
+    \mode<beamer>{\animategraphics[autoplay,palindrome,height=\imageheight,every=\everyframe]{24}{./movies/scan/reconstructions/KP-TNIKWT02_360_reconstructions_of_552_800_px_}{000}{277}}%
+    \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/reconstructions/KP-TNIKWT02_360_reconstructions_of_552_800_px_100}}%
+    \begin{itemize}
+        \item Based on hundreds of angular views acquired while the object rotates, a computer synthesizes a stack of virtual cross section slices through the object.
+        \item Radon transform
+        \item Filtered back projection
+        \item Cone beam reconstruction~\cite{Feldkamp1984}
+        \item Corrections (beam hardening, etc.)
+        \item Writing to stack
+    \end{itemize}
 \end{frame}
 
 \begin{frame}[allowframebreaks]
-  \frametitle{Visualization}
-  \begin{tikzpicture}[remember picture,overlay]%
-  \node at (current page.center){%
-    \mode<beamer>{\animategraphics[autoplay,loop,height=\paperheight,every=\everyframe]{24}{./movies/scan/visualization/lung}{000}{240}}%
-    \mode<handout>{\includegraphics[height=\paperheight]{./movies/scan/visualization/lung000}}%
-    };%
-  \end{tikzpicture}%
-  \pagebreak
-  \begin{itemize}
-    \item Based on the reconstructions, a computer synthesizes a three-dimensional view of the scanned sample
-  \end{itemize}
+    \frametitle{Visualization}
+    \begin{tikzpicture}[remember picture,overlay]%
+        \node at (current page.center){%
+            \mode<beamer>{\animategraphics[autoplay,loop,height=\paperheight,every=\everyframe]{24}{./movies/scan/visualization/lung}{000}{240}}%
+            \mode<handout>{\includegraphics[height=\paperheight]{./movies/scan/visualization/lung000}}%
+        };%
+    \end{tikzpicture}%
+    \pagebreak
+    \begin{itemize}
+        \item Based on the reconstructions, a computer synthesizes a three-dimensional view of the scanned sample
+    \end{itemize}
 \end{frame}
 
 \subsection{Interaction of x-rays with matter}
 \begin{frame}
-  \frametitle{X-ray interaction}
-  \begin{itemize}
-    \item \textquote[\cite{xrayphysics}]{X-rays interact with tissue in 2 main ways: photoelectric effect and Compton scatter.
-        To a first approximation, the photoelectric effect contributes to contrast while the Compton effect contributes to noise.
-      Both contribute to dose.}
-      \begin{itemize}
-        \item Photoelectric absorption (\(\tau\)) is strongly dependent on the atomic number \(Z\) of the absorbing material: \(\tau\propto\frac{Z^4}{E^{3.5}}\)
-          \note{From \href{https://radiopaedia.org/articles/photoelectric-effect}{Radiopaedia.org}: Therefore if \(Z\) doubles, PEA will increase by a factor of 16 (\(2^4=16\)), and if \(E\) doubles PEA will be reduced by a factor of 11.
-            Small changes in \(Z\) and \(E\) can therefore significantly affect PEA\@.
-            This has practical implications in the field of radiation protection and is the reason why materials with a high \(Z\) such as lead (\(Z= 82\)) are useful shielding materials.
-            The dependence of PEA on \(Z\) and \(E\) means that it is the major contributor to beam attenuation up to approximately \qty{30}{\kilo\electronvolt} when human tissues (\(Z=7.4\)) are irradiated.
-          At beam energies above this, the Compton effect predominates.}
-        \item Compton scattering is one of the principle forms of photon interaction and is directly proportional to the (electron \& physical) density of the material.
-          It does \emph{not} depend on the atomic number: \(\lambda' - \lambda = \frac{h}{m_e c}\left(1-\cos{\theta}\right)\)
-          \note{Where \(\lambda\) is the initial wavelength, \(\lambda'\) is the wavelength after scattering, \(h\) is the Planck constant, \(m_e\) is the electron rest mass, \(c\) is the speed of light, and \(\theta\) is the scattering angle.}
-      \end{itemize}
-    \item Lowering x-ray energy increases contrast
-    \item X-ray penetration decreases exponentially with sample thickness~\cite[\ie{} Beer-Lamberts law]{wiki:beer-lambert}: \(I(t) = I_0 \, e^{-\alpha z}\)
-  \end{itemize}
+    \frametitle{X-ray interaction}
+    \begin{itemize}
+        \item \textquote[\cite{xrayphysics}]{X-rays interact with tissue in 2 main ways: photoelectric effect and Compton scatter.
+                To a first approximation, the photoelectric effect contributes to contrast while the Compton effect contributes to noise.
+            Both contribute to dose.}
+            \begin{itemize}
+                \item Photoelectric absorption (\(\tau\)) is strongly dependent on the atomic number \(Z\) of the absorbing material: \(\tau\propto\frac{Z^4}{E^{3.5}}\)
+                    \note{From \href{https://radiopaedia.org/articles/photoelectric-effect}{Radiopaedia.org}: Therefore if \(Z\) doubles, PEA will increase by a factor of 16 (\(2^4=16\)), and if \(E\) doubles PEA will be reduced by a factor of 11.
+                        Small changes in \(Z\) and \(E\) can therefore significantly affect PEA\@.
+                        This has practical implications in the field of radiation protection and is the reason why materials with a high \(Z\) such as lead (\(Z= 82\)) are useful shielding materials.
+                        The dependence of PEA on \(Z\) and \(E\) means that it is the major contributor to beam attenuation up to approximately \qty{30}{\kilo\electronvolt} when human tissues (\(Z=7.4\)) are irradiated.
+                    At beam energies above this, the Compton effect predominates.}
+                \item Compton scattering is one of the principal forms of photon interaction and is directly proportional to the (electron \& physical) density of the material.
+                    It does \emph{not} depend on the atomic number: \(\lambda' - \lambda = \frac{h}{m_e c}\left(1-\cos{\theta}\right)\)
+                    \note{Where \(\lambda\) is the initial wavelength, \(\lambda'\) is the wavelength after scattering, \(h\) is the Planck constant, \(m_e\) is the electron rest mass, \(c\) is the speed of light, and \(\theta\) is the scattering angle.}
+            \end{itemize}
+        \item Lowering x-ray energy increases contrast
+        \item X-ray penetration decreases exponentially with sample thickness: \(I(z) = I_0 \, e^{-\alpha z}\)~\cite[\ie{} Beer--Lambert law]{wiki:beer-lambert}
+    \end{itemize}
 \end{frame}
 
 \begin{frame}
-  \frametitle{Composition of biological tissues}
-  Tissue: content by mass percentage
-  \centering
-  \begin{table}%
-    \only<1|handout:0>{%
-      \pgfplotstabletypeset[%
-        col sep=comma,% the seperator in our .csv file
-        display columns/0/.style={string type},%
-        % section 3.2 in pgfplotstable manual
-        every head row/.style={before row={\toprule}},%
-        every row no 0/.style={after row=\midrule},%
-        every last row/.style={after row=\bottomrule},%
-      ]{./tables/tissue-composition.csv}%
-    }%
-    \only<2|handout:1>{%
-      \pgfplotstabletypeset[%
-        col sep=comma,% the seperator in our .csv file
-        display columns/0/.style={string type},%
-        every head row/.style={before row={\toprule}},%
-        every row no 0/.style={after row=\midrule},%
-        every last row/.style={after row=\bottomrule},%
-        % make certain cells ubRed, based on https://tex.stackexchange.com/a/296914/828
-        every row 1 column 2/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
-        every row 2 column 4/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
-        every row 3 column 4/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
-        every row 4 column 4/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
-        every row 5 column 4/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
-        every row 6 column 6/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
-        every row 6 column 10/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}}%
-      ]{./tables/tissue-composition.csv}%
-    }%
-  \end{table}
-  \note{In an \emph{unstained} sample, bone, lean tissue, fat and air can be distinguished easily}
+    \frametitle{Composition of biological tissues}
+    Tissue: content by mass percentage
+    \centering
+    \begin{table}%
+        \only<1|handout:0>{%
+            \pgfplotstabletypeset[%
+                col sep=comma,% the seperator in our .csv file
+                display columns/0/.style={string type},%
+                % section 3.2 in pgfplotstable manual
+                every head row/.style={before row={\toprule}},%
+                every row no 0/.style={after row=\midrule},%
+                every last row/.style={after row=\bottomrule},%
+            ]{./tables/tissue-composition.csv}%
+        }%
+        \only<2|handout:1>{%
+            \pgfplotstabletypeset[%
+                col sep=comma,% the seperator in our .csv file
+                display columns/0/.style={string type},%
+                every head row/.style={before row={\toprule}},%
+                every row no 0/.style={after row=\midrule},%
+                every last row/.style={after row=\bottomrule},%
+                % make certain cells ubRed, based on https://tex.stackexchange.com/a/296914/828
+                every row 1 column 2/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
+                every row 2 column 4/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
+                every row 3 column 4/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
+                every row 4 column 4/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
+                every row 5 column 4/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
+                every row 6 column 6/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}},%
+                every row 6 column 10/.style={postproc cell content/.append style={/pgfplots/table/@cell content/.add={\cellcolor{ubRed!61.8}}{}}}%
+            ]{./tables/tissue-composition.csv}%
+        }%
+    \end{table}
+    \note{In an \emph{unstained} sample, bone, lean tissue, fat and air can be distinguished easily}
 \end{frame}
 
 \begin{frame}{Contrast vs.\ Staining}
-  \centering
-  \includegraphics<1|handout:1>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.000.MiddleSlices}\vfill%
-  \includegraphics<1|handout:1>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.238.MiddleSlices}%
-  \includegraphics<2|handout:2>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.000.MiddleSlices.Lineprofile}\vfill%
-  \includegraphics<2|handout:2>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.238.MiddleSlices.Lineprofile}%
-  \includegraphics<3|handout:0>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.000.MIPs}\vfill%
-  \includegraphics<3|handout:0>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.238.MIPs}%
+    \centering
+    \includegraphics<1|handout:1>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.000.MiddleSlices}\vfill%
+    \includegraphics<1|handout:1>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.238.MiddleSlices}%
+    \includegraphics<2|handout:2>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.000.MiddleSlices.Lineprofile}\vfill%
+    \includegraphics<2|handout:2>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.238.MiddleSlices.Lineprofile}%
+    \includegraphics<3|handout:0>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.000.MIPs}\vfill%
+    \includegraphics<3|handout:0>[height=\dimexpr\imageheight/2\relax]{./images/contrast/Mouse01.238.MIPs}%
 \end{frame}
 
 \begin{frame}
-  \frametitle{What to use?}
-  \begin{itemize}
-    \item \href{http://fiji.sc/}{ImageJ/Fiji}~\cite{Schindelin2012}
-    \item Reproducible research, \ie{} pretty images are nice, but we want quantitative numbers
-      \begin{itemize}
-        \item \href{https://www.python.org/}{\faPython} in \href{https://jupyter.org/}{Jupyter}~\cite{Kluyver2016}
-        \item \href{https://git-scm.com/}{\faGit}
-        \item Script all your things!
-        \item Data repositories; \ie{} sharing is caring!
-      \end{itemize}
-    \item Also see \href{https://ilias.unibe.ch/go/sess/3400760}{\emph{Fundamentals of Digital Image Processing} by Guillaume Witz}, especially the part after \emph{\href{https://docs.google.com/presentation/d/1JaYfH2rMMTRIhhS0tz5vR6odeh0UJ-qWRw1mebEH7c0/edit?slide=id.g38af0c6e582_0_0\#slide=id.g38af0c6e582_0_0}{MATERIAL FOR EXAM STOPS HERE} on page 66}.
-  \end{itemize}
+    \frametitle{What to use?}
+    \begin{itemize}
+        \item \href{http://fiji.sc/}{ImageJ/Fiji}~\cite{Schindelin2012}
+        \item Reproducible research, \ie{} pretty images are nice, but we want quantitative numbers
+            \begin{itemize}
+                \item \href{https://www.python.org/}{\faPython} in \href{https://jupyter.org/}{Jupyter}~\cite{Kluyver2016}
+                \item \href{https://git-scm.com/}{\faGit}
+                \item Script all your things!
+                \item Data repositories; \ie{} sharing is caring!
+            \end{itemize}
+        \item Also see \href{https://ilias.unibe.ch/go/sess/3400760}{\emph{Fundamentals of Digital Image Processing} by Guillaume Witz}, especially the part after \emph{\href{https://docs.google.com/presentation/d/1JaYfH2rMMTRIhhS0tz5vR6odeh0UJ-qWRw1mebEH7c0/edit?slide=id.g38af0c6e582_0_0\#slide=id.g38af0c6e582_0_0}{MATERIAL FOR EXAM STOPS HERE} on page 66}.
+    \end{itemize}
 \end{frame}
 
 \begin{frame}
-  \frametitle{Imaging}
-  \centering
-  % Download Nadias presentation from https://ilias.unibe.ch/go/sess/3400763
-  % Then `pdfseparate MIC_2025.pdf MIC_2025-%03d.pdf` and copy relevant slide images to here
-  \only<1|handout:0>{\citeslide{./images/MIC_2025-023}{https://ilias.unibe.ch/go/sess/3400763}{Light Sheet Microscopy}{Nadia Mercader}{23}}%
-  \only<2|handout:1>{\citeslide{./images/MIC_2025-033}{https://ilias.unibe.ch/go/sess/3400763}{Light Sheet Microscopy}{Nadia Mercader}{33}}%
+    \frametitle{Imaging}
+    \centering
+    % Download Nadias presentation from https://ilias.unibe.ch/go/sess/3400763
+    % Then `pdfseparate MIC_2025.pdf MIC_2025-%03d.pdf` and copy relevant slide images to here
+    \only<1|handout:0>{\citeslide{./images/MIC_2025-023}{https://ilias.unibe.ch/go/sess/3400763}{Light Sheet Microscopy}{Nadia Mercader}{23}}%
+    \only<2|handout:1>{\citeslide{./images/MIC_2025-033}{https://ilias.unibe.ch/go/sess/3400763}{Light Sheet Microscopy}{Nadia Mercader}{33}}%
 \end{frame}
 \renewcommand{\imageheight}{0.72\paperheight}%
 
 \section{Example: Looking at fish (teeth)}
 \begin{frame}
-  \frametitle{Cichlids study overview}
-  \begin{columns}
-    \begin{column}{0.5\linewidth}
-      Collaboration with the \href{https://www.aqua.iee.unibe.ch/}{Institute of Ecology and Evolution}
-      \begin{itemize}
-        \item 133 Cichlids from Lake Victoria, East Africa
-        \begin{itemize}
-          \item Functional anatomy of the skulls and jaws
-          \item \qtyrange{6}{18}{\centi\meter} in size
-        \end{itemize}
-        \item 375 scans in total
-        \begin{itemize}
-          \item Voxelsizes from \qtyrange{3.5}{50}{\micro\meter}
-          \item 46 days of scanning time
-          \item \qty{9.8}{\tera\byte} of raw (projection) data
-          \item \qty{1.5}{\tera\byte}/+\num{1000000} reconstructions
-          \item Reproducible and automated dataset wrangling, checking and image analysis (\href{https://www.python.org/}{\faPython} in \href{https://jupyter.org/}{Jupyter}~\cite{Kluyver2016})
-        \end{itemize}
-      \end{itemize}
-    \end{column}
-    \begin{column}{0.5\linewidth}
-      \centering%
-      \only<1|handout:1>{%
-        \includegraphics[width=\imagewidth]{./images/cichlids/journal.pone.0291003.g001.png}%
-        \sourcelink{https://doi.org/10.1371/journal.pone.0291003.g001}{DOI:gsst8t}{Fig.~1}%
-        }%
-      \only<2|handout:0>{%
-        \animategraphics[loop,autoplay,width=\linewidth,every=\everyframe]{24}{./movies/coder/coder-}{0}{133}%
-        \source{gph.is/2nqkple}{}%
-        }%
-    \end{column}
-  \end{columns}
+    \frametitle{Cichlids study overview}
+    \begin{columns}
+        \begin{column}{0.5\linewidth}
+            Collaboration with the \href{https://www.aqua.iee.unibe.ch/}{Institute of Ecology and Evolution}
+            \begin{itemize}
+                \item 133 Cichlids from Lake Victoria, East Africa
+                    \begin{itemize}
+                        \item Functional anatomy of the skulls and jaws
+                        \item \qtyrange{6}{18}{\centi\meter} in size
+                    \end{itemize}
+                \item 375 scans in total
+                    \begin{itemize}
+                        \item Voxel sizes from \qtyrange{3.5}{50}{\micro\meter}
+                        \item 46 days of scanning time
+                        \item \qty{9.8}{\tera\byte} of raw (projection) data
+                        \item \qty{1.5}{\tera\byte}/+\num{1000000} reconstructions
+                        \item Reproducible and automated dataset wrangling, checking and image analysis (\href{https://www.python.org/}{\faPython} in \href{https://jupyter.org/}{Jupyter}~\cite{Kluyver2016})
+                    \end{itemize}
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.5\linewidth}
+            \centering%
+            \only<1|handout:1>{%
+                \includegraphics[width=\imagewidth]{./images/cichlids/journal.pone.0291003.g001.png}%
+                \sourcelink{https://doi.org/10.1371/journal.pone.0291003.g001}{DOI:gsst8t}{Fig.~1}%
+            }%
+            \only<2|handout:0>{%
+                \animategraphics[loop,autoplay,width=\linewidth,every=\everyframe]{24}{./movies/coder/coder-}{0}{133}%
+                \source{gph.is/2nqkple}{}%
+            }%
+        \end{column}
+    \end{columns}
 \end{frame}
 
 \begin{frame}
-  \renewcommand{\imagewidth}{0.9\linewidth}%
-  \frametitle{Visualization}%
-  \centering%
-  % Generate animations in ImageJ with 3Dscript (files are in repository)
-  % Save out as .tif slices
-  % mogrify -format png -transparent "rgb(255,255,255)" -fuzz 4% *.tif
-  \only<1|handout:1>{%
-    \pgfmathsetlength{\imagescale}{\imagewidth/1280}%
-    \def\x{791}% scalebar-x starting at golden ratio of image width of 1280px = 791
-    \def\y{648}% scalebar-y at 90% of image height of 720px = 648
-    \begin{tikzpicture}[x=\imagescale,y=-\imagescale]%
-      \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./movies/EAWAG/animation.head/104016.head.rec.animation.0000.png}};%
-      % 196.739px = 6.045mm -> 100px = 3072.594um -> 16.273px = 500um, 3.255px = 100um
-      \draw[|-|,white,shadowed] (652,353) -- (849,369) node [sloped,midway,above] {\shadowtext{\(\approx\)\SI{6}{\milli\meter}}};%
-    \end{tikzpicture}%
-  }%
-  \note[item]<1>{Fish 104016, Scan head\_rec; scanned on 2022-01-27T13:32:59 on the SkyScan2214, with a voxel size of \qty{13.0}{\micro\meter}.}%
-  \note[item]<1>{The eye has a diameter of approximately \qty{6}{\milli\meter}.}%
-  \note[item]<1>{DOI:10.1002/ece3.9669: The detritivorous Enterochromis cinctus Greenwood \& Gee, 1969 has a red dorsum and a bright yellow flank too but it has dark vertical bars and lacks any mid-lateral band.%
-    Before the near extinctions, it used to occur at depths between \qtyrange{13}{60}{\meter} (Greenwood \& Gee, 1969).}%
-  \only<2|handout:2>{%
-    % Show PJ
-    \mode<beamer>{\animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head/104016.head.rec.animation.0}{000}{120}}%
-    \mode<handout>{\includegraphics[width=\imagewidth]{./movies/EAWAG/animation.head/104016.head.rec.animation.0120}}%
-  }%
-  \only<3|handout:0>{%
-    % Show full head again
-    \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head/104016.head.rec.animation.}{0121}{0240}%
-  }%
-  \only<4|handout:0>{%
-    % Zoom to otolith
-    \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head/104016.head.rec.animation.}{0240}{0360}%
-  }%
-  \only<5|handout:0>{%
-    %Move to PJ
-    \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head/104016.head.rec.animation.}{0361}{480}%
-  }%
-  \only<6|handout:0>{%
-    %Animate from head-dataset to segmented pj
-    \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head2pj/morphed.0}{000}{240}%
+    \renewcommand{\imagewidth}{0.9\linewidth}%
+    \frametitle{Visualization}%
+    \centering%
+    % Generate animations in ImageJ with 3Dscript (files are in repository)
+    % Save out as .tif slices
+    % mogrify -format png -transparent "rgb(255,255,255)" -fuzz 4% *.tif
+    \only<1|handout:1>{%
+        \pgfmathsetlength{\imagescale}{\imagewidth/1280}%
+        \def\x{791}% scalebar-x starting at golden ratio of image width of 1280px = 791
+        \def\y{648}% scalebar-y at 90% of image height of 720px = 648
+        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]%
+            \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./movies/EAWAG/animation.head/104016.head.rec.animation.0000.png}};%
+            % 196.739px = 6.045mm -> 100px = 3072.594um -> 16.273px = 500um, 3.255px = 100um
+            \draw[|-|,white,shadowed] (652,353) -- (849,369) node [sloped,midway,above] {\shadowtext{\(\approx\)\SI{6}{\milli\meter}}};%
+        \end{tikzpicture}%
     }%
-  \only<7|handout:3>{%
-    \pgfmathsetlength{\imagescale}{0.9\linewidth/1280}%
-    \def\x{791}% scalebar-x starting at golden ratio of image width of 1280px = 791
-    \def\y{648}% scalebar-y at 90% of image height of 720px = 648
-    \begin{tikzpicture}[x=\imagescale,y=-\imagescale]%
-      \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./movies/EAWAG/animation.pj/104016.pj.animation.0000.png}};%
-      % 846.456px = 4.9mm -> 100px = 578.885um -> 86.373px = 500um, 17.275px = 100um
-      \draw[|-|,white,shadowed] (209,23) -- (1055,26) node [sloped,midway,below] {\shadowtext{\(\approx\)\SI{5}{\milli\meter}}};%
-    \end{tikzpicture}%
-  }%
-  \note[item]<6|handout:0>{Fish 104016, Scan pharynx\_rec; scanned on 2021-02-04T13:30:11 on the SkyScan1272, with a voxel size of \qty{5.0}{\micro\meter}.}%
-  \note[item]<6|handout:0>{The distance between the two ends at the top is approximately \qty{5}{\milli\meter}.}%
+    \note[item]<1>{Fish 104016, Scan head\_rec; scanned on 2022-01-27T13:32:59 on the SkyScan2214, with a voxel size of \qty{13.0}{\micro\meter}.}%
+    \note[item]<1>{The eye has a diameter of approximately \qty{6}{\milli\meter}.}%
+    \note[item]<1>{DOI:10.1002/ece3.9669: The detritivorous Enterochromis cinctus Greenwood \& Gee, 1969 has a red dorsum and a bright yellow flank too but it has dark vertical bars and lacks any mid-lateral band.%
+    Before the near extinctions, it used to occur at depths between \qtyrange{13}{60}{\meter} (Greenwood \& Gee, 1969).}%
+    \only<2|handout:2>{%
+        % Show PJ
+        \mode<beamer>{\animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head/104016.head.rec.animation.0}{000}{120}}%
+        \mode<handout>{\includegraphics[width=\imagewidth]{./movies/EAWAG/animation.head/104016.head.rec.animation.0120}}%
+    }%
+    \only<3|handout:0>{%
+        % Show full head again
+        \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head/104016.head.rec.animation.}{0121}{0240}%
+    }%
+    \only<4|handout:0>{%
+        % Zoom to otolith
+        \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head/104016.head.rec.animation.}{0240}{0360}%
+    }%
+    \only<5|handout:0>{%
+        %Move to PJ
+        \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head/104016.head.rec.animation.}{0361}{480}%
+    }%
+    \only<6|handout:0>{%
+        %Animate from head-dataset to segmented pj
+        \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head2pj/morphed.0}{000}{240}%
+    }%
+    \only<7|handout:3>{%
+        \pgfmathsetlength{\imagescale}{0.9\linewidth/1280}%
+        \def\x{791}% scalebar-x starting at golden ratio of image width of 1280px = 791
+        \def\y{648}% scalebar-y at 90% of image height of 720px = 648
+        \begin{tikzpicture}[x=\imagescale,y=-\imagescale]%
+            \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./movies/EAWAG/animation.pj/104016.pj.animation.0000.png}};%
+            % 846.456px = 4.9mm -> 100px = 578.885um -> 86.373px = 500um, 17.275px = 100um
+            \draw[|-|,white,shadowed] (209,23) -- (1055,26) node [sloped,midway,below] {\shadowtext{\(\approx\)\SI{5}{\milli\meter}}};%
+        \end{tikzpicture}%
+    }%
+    \note[item]<6|handout:0>{Fish 104016, Scan pharynx\_rec; scanned on 2021-02-04T13:30:11 on the SkyScan1272, with a voxel size of \qty{5.0}{\micro\meter}.}%
+    \note[item]<6|handout:0>{The distance between the two ends at the top is approximately \qty{5}{\milli\meter}.}%
     \only<8|handout:0>{%
-    \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.pj/104016.pj.animation.0}{000}{180}%
-  }%
-  \only<9|handout:0>{%
-    \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.pj/104016.pj.animation.}{0181}{0359}%
-  }%
-  \note[item]<9|handout:0>{A human hair typically has a thickness ranging from \qtyrange{17}{181}{\micro\meter}, depending on various factors like the individual's hair type, age, and ethnicity. On average, most human hair strands fall between \qtyrange{50}{100}{\micro\meter} in diameter.}%
+        \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.pj/104016.pj.animation.0}{000}{180}%
+    }%
+    \only<9|handout:0>{%
+        \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.pj/104016.pj.animation.}{0181}{0359}%
+    }%
+    \note[item]<9|handout:0>{A human hair typically has a thickness ranging from \qtyrange{17}{181}{\micro\meter}, depending on various factors like the individual's hair type, age, and ethnicity. On average, most human hair strands fall between \qtyrange{50}{100}{\micro\meter} in diameter.}%
 \end{frame}
 
 \begin{frame}
-  \frametitle{Automated extraction of object of interest}
-  \centering%
-  \includegraphics<1|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_01_Overview}%
-  \includegraphics<2|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_02_GrayValues}%
-  \includegraphics<3|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_03_GrayValuesRegion}%
-  \includegraphics<4|handout:1>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_04_GrayValuesSmoothed}%
-  \includegraphics<5|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_05_Peaks}%
-  \includegraphics<6|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_06_Peaks_All}%
-  \includegraphics<7|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_07_ExtractedRegions}%
-  \includegraphics<8|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_08_ExtractedRegionsMIPs}%
-  \includegraphics<9|handout:2>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_09_ExtractedOtolithMasked}%
-  \only<10|handout:0>{\href{https://htmlpreview.github.io/?https://github.com/habi/EAWAG-manuscript/blob/main/content/data/104016_Enterochromis_I_cinctus_St_E.head.rec.Otolith.Region.3D.html}{Exported 3D view}}%
+    \frametitle{Automated extraction of object of interest}
+    \centering%
+    \includegraphics<1|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_01_Overview}%
+    \includegraphics<2|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_02_GrayValues}%
+    \includegraphics<3|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_03_GrayValuesRegion}%
+    \includegraphics<4|handout:1>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_04_GrayValuesSmoothed}%
+    \includegraphics<5|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_05_Peaks}%
+    \includegraphics<6|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_06_Peaks_All}%
+    \includegraphics<7|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_07_ExtractedRegions}%
+    \includegraphics<8|handout:0>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_08_ExtractedRegionsMIPs}%
+    \includegraphics<9|handout:2>[width=\imagewidth]{./images/cichlids/Otolither_104016_head_09_ExtractedOtolithMasked}%
+    \only<10|handout:0>{\href{https://htmlpreview.github.io/?https://github.com/habi/EAWAG-manuscript/blob/main/content/data/104016_Enterochromis_I_cinctus_St_E.head.rec.Otolith.Region.3D.html}{Exported 3D view}}%
 \end{frame}
 
 \begin{frame}
-  \frametitle{Conclusion}
-  \begin{itemize}
-    \item Efficient use of time, \eg{} more fish does not mean (much) more work
-    \item Reproducible analysis with \emph{free and open-source} software, usable by \emph{anyone}
-    \item Objective analysis, \eg{} no operator bias
-  \end{itemize}
+    \frametitle{Conclusion}
+    \begin{itemize}
+        \item Efficient use of time, \eg{} more fish does not mean (much) more work
+        \item Reproducible analysis with \emph{free and open-source} software, usable by \emph{anyone}
+        \item Objective analysis, \eg{} no operator bias
+    \end{itemize}
 \end{frame}
 
 \begin{frame}%
-  \frametitle{Thanks!}%
-  \begin{itemize}%
-    \item Thanks for listening to me!%
-    \item<2-> \href{https://mannerofspeaking.org/2019/12/29/what-questions-do-you-have-for-me/}{What questions do you have for me?}%
-  \end{itemize}%
-  \only<3|handout:0>{%
-    \begin{tikzpicture}[remember picture,overlay]%
-      \node at (current page.center) {%
-        \animategraphics[autoplay,width=\paperwidth,every=\everyframe]{24}{./movies/mouse_skull/mouse_skull}{000}{236}%
-      };%
-    \end{tikzpicture}%
-  }%
-  \only<4|handout:0>{%
-    \begin{tikzpicture}[remember picture,overlay]%
-      \node at (current page.center) {%
-        \animategraphics[loop,autoplay,width=\paperwidth,every=\everyframe]{24}{./movies/samichlous/samichlous0}{000}{480}%
-      };%
-    \end{tikzpicture}%
-  }%
+    \frametitle{Thanks!}%
+    \begin{itemize}%
+        \item Thanks for listening to me!%
+        \item<2-> \href{https://mannerofspeaking.org/2019/12/29/what-questions-do-you-have-for-me/}{What questions do you have for me?}%
+    \end{itemize}%
+    \only<3|handout:0>{%
+        \begin{tikzpicture}[remember picture,overlay]%
+            \node at (current page.center) {%
+                \animategraphics[autoplay,width=\paperwidth,every=\everyframe]{24}{./movies/mouse_skull/mouse_skull}{000}{236}%
+            };%
+        \end{tikzpicture}%
+    }%
+    \only<4|handout:0>{%
+        \begin{tikzpicture}[remember picture,overlay]%
+            \node at (current page.center) {%
+                \animategraphics[loop,autoplay,width=\paperwidth,every=\everyframe]{24}{./movies/samichlous/samichlous0}{000}{480}%
+            };%
+        \end{tikzpicture}%
+    }%
 \end{frame}
 
 \appendix
@@ -889,26 +891,26 @@ Laws of Physics for Microscopists}{Michael Jaeger}{5}%
 \makeatother
 
 \begin{frame}[allowframebreaks]
-  \frametitle{References}
-  %\renewcommand*{\bibfont}{\footnotesize}%
-  \printbibliography%
+    \frametitle{References}
+    %\renewcommand*{\bibfont}{\footnotesize}%
+    \printbibliography%
 \end{frame}
 
 \begin{frame}
-  \frametitle[Colophon]{\href{https://en.wikipedia.org/wiki/Colophon_(publishing)}{Colophon}}
-  \begin{itemize}
-    \item This \textsc{beamer} presentation was crafted in \LaTeX\xspace with the (slightly adapted) \href{http://intern.unibe.ch/dienstleistungen/corporate_design_und_vorlagen/praesentationen/}{template from \emph{Corporate Design und Vorlagen} of the University of Bern}.
+    \frametitle[Colophon]{\href{https://en.wikipedia.org/wiki/Colophon_(publishing)}{Colophon}}
     \begin{itemize}
-      \item \href{https://github.com/habi/lecture.microtomography/}{Complete source code: git.io/fjpP7}
-      \item The \LaTeX\xspace code is automatically compiled with a \href{https://github.com/actions}{GitHub action} to a \href{https://habi.github.io/Lecture.Microtomography/XRayMicroTomography.Handout.pdf}{(handout) PDF which you can access here: git.io/JeQxO}
+        \item This \textsc{beamer} presentation was crafted in \LaTeX\xspace with the (slightly adapted) \href{http://intern.unibe.ch/dienstleistungen/corporate_design_und_vorlagen/praesentationen/}{template from \emph{Corporate Design und Vorlagen} of the University of Bern}.
+            \begin{itemize}
+                \item \href{https://github.com/habi/lecture.microtomography/}{Complete source code: git.io/fjpP7}
+                \item The \LaTeX\xspace code is automatically compiled with a \href{https://github.com/actions}{GitHub action} to a \href{https://habi.github.io/Lecture.Microtomography/XRayMicroTomography.Handout.pdf}{(handout) PDF which you can access here: git.io/JeQxO}
+            \end{itemize}
+        \item Did you spot an error?
+            \begin{itemize}
+                \item \href{https://github.com/habi/lecture.microtomography/issues}{File an issue: git.io/fjpPb}
+                \item \href{https://github.com/habi/lecture.microtomography/pulls}{Submit a pull request: git.io/fjpPN}
+                \item \href{mailto:david.haberthuer@unibe.ch?subject=Error\%20in\%20the\%20(micro)-tomography\%20lecture\&body=https://xkcd.com/386/}{Send me an email: david.haberthuer@unibe.ch}
+            \end{itemize}
     \end{itemize}
-    \item Did you spot an error?
-    \begin{itemize}
-      \item \href{https://github.com/habi/lecture.microtomography/issues}{File an issue: git.io/fjpPb}
-      \item \href{https://github.com/habi/lecture.microtomography/pulls}{Submit a pull request: git.io/fjpPN}
-      \item \href{mailto:david.haberthuer@unibe.ch?subject=Error\%20in\%20the\%20(micro)-tomography\%20lecture\&body=https://xkcd.com/386/}{Send me an email: david.haberthuer@unibe.ch}
-    \end{itemize}
-  \end{itemize}
 \end{frame}
 
 \end{document}
