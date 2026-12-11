@@ -205,7 +205,7 @@
             \begin{itemize}
                 \item 1895: Wilhelm Conrad Röntgen discovers X-rays
                 \item<2-> \citeyear{Cormack1963}:~\citeauthor{Cormack1963} used a collimated \ce{^{60}Co} source and a Geiger counter as a detector~\cite{Cormack1963}%
-                \item<3-> \citeyear{Hounsfield1976a}~\citeauthor{Hounsfield1976a} worked on first clinical scanner~\cite{Hounsfield1976a}%
+                \item<3-> \citeyear{Hounsfield1976a}:~\citeauthor{Hounsfield1976a} worked on first clinical scanner~\cite{Hounsfield1976a}%
                 \item<5-> Nobel Prize in 1979, jointly for Allan Cormack and Godfrey Hounsfield
                 \item<6-> CT scanner generations
                     \begin{itemize}
@@ -603,7 +603,7 @@
     % Movie frames generated with https://github.com/habi/Lecture.Microtomography/blob/master/Notebooks/FromProjectionsToReconstructions.ipynb
     \mode<beamer>{\animategraphics[autoplay,loop,height=\imageheight,every=\everyframe]{24}{./movies/scan/projections/KP-TNIKWT02_360_projections_of_940_800_px_}{000}{313}}%
     \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/projections/KP-TNIKWT02_360_projections_of_940_800_px_000}}%
-    % Movie downloaded from https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs, sligthly cropped in ImageJ, saved out and PNG images and piped through oxipng
+    % Movie downloaded from https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs, slightly cropped in ImageJ, saved out as PNGs and piped through oxipng
     \mode<beamer>{\animategraphics[autoplay,palindrome,height=\imageheight,every=\everyframe]{6}{./movies/scan/acquisition/TOMO_gif_CT_signed00}{00}{91}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
     \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/acquisition/TOMO_gif_CT_signed0020}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
     \framebreak
@@ -611,7 +611,7 @@
         \item A (micro-focus) x-ray source illuminates the object
         \item The x-rays penetrate the sample and are attenuated
         \item A scintillator converts the x-rays to visible light
-        \item A (planar) x-ray detector collects (magnified) projection images.
+        \item A (planar) x-ray detector collects (magnified) projection images
         \item The projections are recorded on disk
     \end{itemize}
 \end{frame}
@@ -619,7 +619,7 @@
 \begin{frame}[allowframebreaks]
     \frametitle{Reconstructions}
     \centering%
-    % Movie downloaded from https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs, sligthly cropped in ImageJ, saved out and PNG images and piped through oxipng
+    % Movie downloaded from https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs, slightly cropped in ImageJ, saved out as PNGs and piped through oxipng
     \mode<beamer>{\animategraphics[autoplay,palindrome,height=\imageheight,every=\everyframe]{3}{./movies/scan/sinogram/TOMO_FBP_gif_CT_signed00}{00}{61}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
     \mode<handout>{\includegraphics[height=\imageheight]{./movies/scan/sinogram/TOMO_FBP_gif_CT_signed0055}\sourceqr{https://sites.google.com/a/fulbrightmail.org/kesnersmedicalphysics/home/education/3d-image-reconstruction-explained-with-animated-gifs}}%
     \mode<beamer>{\animategraphics[autoplay,palindrome,height=\imageheight,every=\everyframe]{24}{./movies/scan/reconstructions/KP-TNIKWT02_360_reconstructions_of_552_800_px_}{000}{277}}%
@@ -678,7 +678,7 @@
     \begin{table}%
         \only<1|handout:0>{%
             \pgfplotstabletypeset[%
-                col sep=comma,% the seperator in our .csv file
+                col sep=comma,% the separator in our .csv file
                 display columns/0/.style={string type},%
                 % section 3.2 in pgfplotstable manual
                 every head row/.style={before row={\toprule}},%
@@ -688,7 +688,7 @@
         }%
         \only<2|handout:1>{%
             \pgfplotstabletypeset[%
-                col sep=comma,% the seperator in our .csv file
+                col sep=comma,% the separator in our .csv file
                 display columns/0/.style={string type},%
                 every head row/.style={before row={\toprule}},%
                 every row no 0/.style={after row=\midrule},%
