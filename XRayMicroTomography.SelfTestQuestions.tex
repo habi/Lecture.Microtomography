@@ -1,12 +1,11 @@
 \documentclass[a4paper]{exam}
 
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage{textcomp}
-\usepackage[scaled=.92]{helvet}
+\usepackage{fontspec}% Compiled with LuaLaTeX (see .latexmkrc), so use Unicode fonts: needed for the µ of siunitx
+\setsansfont{TeX Gyre Heros}% Free Helvetica clone, same as in the presentation
+\renewcommand{\familydefault}{\sfdefault}% Helvetica all over
 \usepackage[english]{babel}
 \usepackage{microtype}
-\usepackage[detect-all=true]{siunitx}
+\usepackage[mode=match]{siunitx}
 \usepackage[local]{gitinfo2}
 \usepackage{graphicx}
 \usepackage[margin=10pt]{subcaption}
@@ -16,7 +15,7 @@
 \shadowoffset{1pt}
 \shadowcolor{black}
 \usepackage{xspace}
-\usepackage{hyperref}
+\usepackage{hyperref}% load last
 
 \newcommand{\imsize}{\linewidth}% default width of image
 \newlength\imagewidth% needed for scalebar
@@ -24,12 +23,9 @@
 \newcommand{\uct}{{\textmu}CT\xspace}% make our life easier
 \newcommand{\mct}{micro-CT\xspace}% make our life easier
 
-\title{Self-test questions for the lecture on \href{https://ilias.unibe.ch/go/sess/3400779}{X-ray microtomography}}
+\title{Self-test questions for the lecture on \href{https://ilias.unibe.ch/go/sess/3652789}{X-ray Micro-Tomography}}
 \author{David Haberthür}
 \date{\today\xspace| v.\ \gitAbbrevHash}
-
-% Helvetica all over
-\renewcommand{\familydefault}{\sfdefault}
 
 \begin{document}
 
