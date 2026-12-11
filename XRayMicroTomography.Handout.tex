@@ -1,2 +1,4 @@
-\documentclass[handout,aspectratio=169,10pt]{beamer}
-\input{XRayMicroTomography.Slides.tex}
+% This file is used to compile the handout for the students
+% Since it uses the *.Presentation.tex file as input, we can just pass additional options (e.g. handout), letting take care the other file of all other options (like size and aspect ratio)
+\PassOptionsToClass{handout}{beamer}% Same as the presentation, but as handout
+\input{XRayMicroTomography.Presentation.tex}
