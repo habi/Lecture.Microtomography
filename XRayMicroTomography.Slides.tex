@@ -861,21 +861,22 @@
     \begin{itemize}%
         \item Thanks for listening to me!%
         \item<2-> \href{https://mannerofspeaking.org/2019/12/29/what-questions-do-you-have-for-me/}{What questions do you have for me?}%
+            % The overlay animations are placed at the end of the last item, so they don't start a new (empty) line which would make the text move around
+            \only<3|handout:0>{%
+                \begin{tikzpicture}[remember picture,overlay]%
+                    \node at (current page.center) {%
+                        \animategraphics[autoplay,width=\paperwidth,every=\everyframe]{24}{./movies/mouse_skull/mouse_skull}{000}{236}%
+                    };%
+                \end{tikzpicture}%
+            }%
+            \only<4|handout:0>{%
+                \begin{tikzpicture}[remember picture,overlay]%
+                    \node at (current page.center) {%
+                        \animategraphics[loop,autoplay,width=\paperwidth,every=\everyframe]{24}{./movies/samichlous/samichlous0}{000}{480}%
+                    };%
+                \end{tikzpicture}%
+            }%
     \end{itemize}%
-    \only<3|handout:0>{%
-        \begin{tikzpicture}[remember picture,overlay]%
-            \node at (current page.center) {%
-                \animategraphics[autoplay,width=\paperwidth,every=\everyframe]{24}{./movies/mouse_skull/mouse_skull}{000}{236}%
-            };%
-        \end{tikzpicture}%
-    }%
-    \only<4|handout:0>{%
-        \begin{tikzpicture}[remember picture,overlay]%
-            \node at (current page.center) {%
-                \animategraphics[loop,autoplay,width=\paperwidth,every=\everyframe]{24}{./movies/samichlous/samichlous0}{000}{480}%
-            };%
-        \end{tikzpicture}%
-    }%
 \end{frame}
 
 \appendix
