@@ -187,10 +187,9 @@
         \includegraphics[height=\imageheight]{./movies/ct-scanner/ct-scanner0001}%
         \source{youtu.be/2CWpZKuy-NE}{}%
     }%
-    \note{From \href{https://www.bruker.com/products/microtomography/micro-ct-for-sample-scanning/x-ray-micro-ct-microtomography.html}{Bruker Homepage}:
-        Micro computed tomography or micro-CT is X-ray imaging in 3D, by the same method used in hospital CT (or CAT) scans, but on a small scale with massively increased resolution.
-        It really represents 3D microscopy, where very fine scale internal structure of objects is imaged non-destructively.
-        No sample preparation, no staining, no thin slicing---a single scan will image your sample's complete internal 3D structure at high resolution, plus you get your intact sample back at the end!
+    \note{\textquote[\href{https://web.archive.org/web/20201130105230/https://www.bruker.com/products/microtomography/micro-ct-for-sample-scanning/x-ray-micro-ct-microtomography.html}{Bruker website (from Nov 30, 2020)}]{Micro computed tomography or \emph{\mct} is x-ray imaging in 3D, by the same method used in hospital CT (or \emph{CAT}) scans, but on a small scale with massively increased resolution.
+            It really represents 3D microscopy, where very fine scale internal structure of objects is imaged non-destructively.
+        No sample preparation, no staining, no thin slicing - a single scan will image your sample's complete internal 3D structure at high resolution, plus you get your intact sample back at the end!}
     }
 \end{frame}
 
@@ -216,14 +215,13 @@
         \end{column}
         \begin{column}{0.49\linewidth}
             \centering%
-            %\begin{overlayarea}{\linewidth}{\imageareaheight}
-            \includegraphics<1>[height=\imageheight]{./images/First_medical_X-ray_by_Wilhelm_Röntgen_of_his_wife_Anna_Bertha_Ludwig's_hand_-_18951222}%
-            \only<1>{\source{w.wiki/BHAN}{\ccPublicDomain}}%
-            \includegraphics<2>[height=\imageheight]{./images/nbla_294282}%
-            \only<2>{\sourcelink{https://repository.aip.org/node/121569}{AIP Emilio Segrè Visual Archives, Physics Today Collection}{}}%
-            \includegraphics<3>[width=\imagewidth]{./images/large_b990545.jpg}%
-            \only<3>{\sourcelink{https://collection.sciencemuseumgroup.org.uk/objects/co134790/}{Science Museum Group Collection Online}{\ccbync}}%
-            \only<4>{%
+            \includegraphics<1|handout:1>[height=\imageheight]{./images/First_medical_X-ray_by_Wilhelm_Röntgen_of_his_wife_Anna_Bertha_Ludwig's_hand_-_18951222}%
+            \only<1|handout:1>{\source{w.wiki/BHAN}{\ccPublicDomain}}%
+            \includegraphics<2|handout:2>[height=\imageheight]{./images/nbla_294282}%
+            \only<2|handout:2>{\sourcelink{https://repository.aip.org/node/121569}{AIP Emilio Segrè Visual Archives, Physics Today Collection}{}}%
+            \includegraphics<3|handout:3>[width=\imagewidth]{./images/large_b990545.jpg}%
+            \only<3|handout:3>{\sourcelink{https://collection.sciencemuseumgroup.org.uk/objects/co134790/}{Science Museum Group Collection Online}{\ccbync}}%
+            \only<4|handout:4>{%
                 \renewcommand{\imagewidth}{0.52\paperheight}% redefine imagewidth \only here so that we can use the simple way to draw a scale bar. 0.52 is an empirically found value
                 \pgfmathsetlength{\imagescale}{\imagewidth/1055}%
                 \def\x{652}% scalebar-x starting at golden ratio of image width of 1055px = 652
@@ -235,25 +233,26 @@
                     \draw[|-|,white,shadowed] (\x,\y) -- (\x+198.0,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
                 \end{tikzpicture}%
             }%
-            \only<4>{\sourcecite{Beckmann2006}{Figure 5}}%
-            \includegraphics<5>[height=\imageheight]{./images/US3940625-drawings-page-2}%
-            \only<5>{\sourcecite{US3940625A}{p.~2}}%
-            \includegraphics<6>[width=\imagewidth]{./images/History_Generation1}%
-            \only<6>{\sourcecite{Hsieh2003}{Figure 1.12}}%
-            \includegraphics<7>[width=\imagewidth]{./images/History_Generation2}%
-            \only<7>{\sourcecite{Hsieh2003}{Figure 1.13}}%
-            \includegraphics<8>[width=\imagewidth]{./images/History_Generation3}%
-            \only<8>{\sourcecite{Hsieh2003}{Figure 1.14}}%
-            %\end{overlayarea}
+            \only<4|handout:4>{\sourcecite{Beckmann2006}{Figure 5}}%
+            \includegraphics<5|handout:5>[height=\imageheight]{./images/US3940625-drawings-page-2}%
+            \only<5|handout:5>{\sourcecite{US3940625A}{p.~2}}%
+            \includegraphics<6|handout:6>[width=\imagewidth]{./images/History_Generation1}%
+            \only<6|handout:6>{\sourcecite{Hsieh2003}{Figure 1.12}}%
+            \includegraphics<7|handout:7>[width=\imagewidth]{./images/History_Generation2}%
+            \only<7|handout:7>{\sourcecite{Hsieh2003}{Figure 1.13}}%
+            \includegraphics<8|handout:8>[width=\imagewidth]{./images/History_Generation3}%
+            \only<8|handout:8>{\sourcecite{Hsieh2003}{Figure 1.14}}%
         \end{column}
     \end{columns}
     \note<1|handout:1>{I was unable to find conclusive information on the voxel size of the first CT image.
         My head is approximately \qty{16}{\centi\meter} wide.
         I counted 47 voxels across the head in the image.
     This gives a voxel size of \qty{3.4}{\milli\meter} per voxel.}
-    \note<4|handout:4>{Cone-beam MicroCT: A major development was the introduction of cone-beam microCT, which uses a cone-shaped X-ray beam and a flat-panel detector, allowing for faster image acquisition and higher resolution.
-        In the late 1990s, Dr.\ Yoshinori Arai in Japan and Dr.\ Piero Mozzo in Italy independently developed Cone Beam Computed Tomography for oral and maxillofacial radiology.
-    The first commercial system (the NewTom 9000) was introduced in the European market in 1996 and into the US market in 2001, by Italian company Quantitative Radiology.}
+    \note[item]<4|handout:4>{Cone-beam \mct: A major development was the introduction of cone-beam \mct, which uses a cone-shaped X-ray beam and a flat-panel detector, allowing for faster image acquisition and higher resolution.}
+    \note[item]<4|handout:4>{\textquote[\href{https://en.wikipedia.org/wiki/Cone_beam_computed_tomography}{Wikipedia: Cone beam computed tomography}]{
+            In the late 1990s, Dr.\ Yoshinori Arai in Japan and Dr.\ Piero Mozzo in Italy independently developed Cone Beam Computed Technology for oral and maxillofacial radiology.
+        The first commercial system (the NewTom 9000) was introduced in the European market in 1996 and into the US market in 2001, by Italian company Quantitative Radiology (also known as QR, based in Verona).}
+    }
 \end{frame}
 \renewcommand{\imagewidth}{\standardimagewidth}
 
@@ -396,11 +395,12 @@
             }%
         \end{column}
     \end{columns}
-    \note<1|handout:1>{The human head scan was downloaded from the \href{https://www.cancerimagingarchive.net}{Cancer Imaging Archive}.
+    \note[item]<1|handout:1>{The human head scan was downloaded from the \href{https://www.cancerimagingarchive.net}{Cancer Imaging Archive}.
         We loaded the DICOM slices in Fiji, resliced it to show it from the side and then used it to generate an MIP\@.
-        According to the DICOM tags, the voxel size is \qtyproduct{0.4883 x 0.4883 x 0.625}{\milli\meter\cubed}, the image size is \numproduct{512 x 512} pixels.
+    According to the DICOM tags, the voxel size is \qtyproduct{0.4883 x 0.4883 x 0.625}{\milli\meter\cubed}, the image size is \numproduct{512 x 512} pixels.}
+    \note[item]<1|handout:1>{
         The mouse head is the same as shown in the early animation.
-        The files from the early animation were resized 0.25 times; here we used the original dataset (Mouse1265\_Skull\_Gaby\_TKI\_7\_96um\_Al05\_2K) for a reslice and the generation of the MIP\@.
+        The files from the early animation were resized 0.25 times; here we used the original dataset (\path{Mouse1265\_Skull\_Gaby\_TKI\_7\_96um\_Al05\_2K}) for a reslice and the generation of the MIP\@.
     The voxel size of the original data is \qty{7.96}{\micro\meter}, the image size is \numproduct{3295 x 1492} pixels.}
 \end{frame}
 \renewcommand{\imagewidth}{\standardimagewidth}
@@ -656,14 +656,14 @@
             Both contribute to dose.}
             \begin{itemize}
                 \item Photoelectric absorption (\(\tau\)) is strongly dependent on the atomic number \(Z\) of the absorbing material: \(\tau\propto\frac{Z^4}{E^{3.5}}\)
-                    \note{From \href{https://radiopaedia.org/articles/photoelectric-effect}{Radiopaedia.org}: Therefore if \(Z\) doubles, PEA will increase by a factor of 16 (\(2^4=16\)), and if \(E\) doubles PEA will be reduced by a factor of 11.
-                        Small changes in \(Z\) and \(E\) can therefore significantly affect PEA\@.
-                        This has practical implications in the field of radiation protection and is the reason why materials with a high \(Z\) such as lead (\(Z= 82\)) are useful shielding materials.
-                        The dependence of PEA on \(Z\) and \(E\) means that it is the major contributor to beam attenuation up to approximately \qty{30}{\kilo\electronvolt} when human tissues (\(Z=7.4\)) are irradiated.
-                    At beam energies above this, the Compton effect predominates.}
+                    \note[item]{\textquote[\href{https://radiopaedia.org/articles/photoelectric-effect}{Radiopaedia.org}]{Therefore if \(Z\) doubles, Photoelectric absorption (PEA) will increase by a factor of 16 (\(2^4=16\)), and if \(E\) doubles PEA will be reduced by a factor of 11.
+                            Small changes in \(Z\) and \(E\) can therefore significantly affect PEA\@.
+                            This has practical implications in the field of radiation protection and is the reason why materials with a high \(Z\) such as lead (\(Z= 82\)) are useful shielding materials.
+                            The dependence of PEA on \(Z\) and \(E\) means that it is the major contributor to beam attenuation up to approximately \qty{30}{\kilo\electronvolt} when human tissues (\(Z=7.4\)) are irradiated.
+                    At beam energies above this, the Compton effect predominates.}}
                 \item Compton scattering is one of the principal forms of photon interaction and is directly proportional to the (electron \& physical) density of the material.
                     It does \emph{not} depend on the atomic number: \(\lambda' - \lambda = \frac{h}{m_e c}\left(1-\cos{\theta}\right)\)
-                    \note{Where \(\lambda\) is the initial wavelength, \(\lambda'\) is the wavelength after scattering, \(h\) is the Planck constant, \(m_e\) is the electron rest mass, \(c\) is the speed of light, and \(\theta\) is the scattering angle.}
+                    \note[item]{Where \(\lambda\) is the initial wavelength, \(\lambda'\) is the wavelength after scattering, \(h\) is the Planck constant, \(m_e\) is the electron rest mass, \(c\) is the speed of light, and \(\theta\) is the scattering angle.}
             \end{itemize}
         \item Lowering X-ray energy increases contrast
         \item X-ray penetration decreases exponentially with sample thickness: \(I(z) = I_0 \, e^{-\alpha z}\)~\cite[\ie{} Beer--Lambert law]{wiki:beer-lambert}
@@ -784,10 +784,12 @@
             \draw[|-|,white,shadowed] (652,353) -- (849,369) node [sloped,midway,above] {\shadowtext{\(\approx\)\qty{6}{\milli\meter}}};%
         \end{tikzpicture}%
     }%
-    \note[item]<1>{Fish 104016, Scan head\_rec; scanned on 2022-01-27T13:32:59 on the SkyScan2214, with a voxel size of \qty{13.0}{\micro\meter}.}%
-    \note[item]<1>{The eye has a diameter of approximately \qty{6}{\milli\meter}.}%
-    \note[item]<1>{DOI:10.1002/ece3.9669: The detritivorous Enterochromis cinctus Greenwood \& Gee, 1969 has a red dorsum and a bright yellow flank too but it has dark vertical bars and lacks any mid-lateral band.%
-    Before the near extinctions, it used to occur at depths between \qtyrange{13}{60}{\meter} (Greenwood \& Gee, 1969).}%
+    \note[item]<1|handout:1>{Fish 104016, Scan head\_rec; scanned on 2022-01-27T13:32:59 on the SkyScan2214, with a voxel size of \qty{13.0}{\micro\meter}.}%
+    \note[item]<1|handout:1>{The eye has a diameter of approximately \qty{6}{\milli\meter}.}%
+
+
+    \note[item]<1|handout:1>{\textquote[{\cite{Rijssel2022}}]{The detritivorous Enterochromis cinctus \textelp{} has a red dorsum and a bright yellow flank too but it has dark vertical bars and lacks any mid-lateral band.
+    Before the near extinctions, it used to occur at depths between \qtyrange{13}{60}{\meter} \textelp{}.}}%
     \only<2|handout:2>{%
         % Show PJ
         \mode<beamer>{\animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.head/104016.head.rec.animation.0}{000}{120}}%
