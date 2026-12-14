@@ -104,7 +104,7 @@
       \verb 10.1152/ajprenal.00099.2017
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/Z457KMJX/Hlushchuk et al. - 2017 - Cutting-edge microangio-CT new dimensions in vascular imaging and kidney morphometry.pdf
+      \verb /home/habi/Zotero/storage/Z457KMJX/Hlushchuk et al. - 2017 - Cutting-edge microangio-CT new dimensions in vascular imaging and kidney morphometry.pdf
       \endverb
     \endentry
     \entry{Nording2021}{article}{}{}
@@ -245,9 +245,6 @@
            given={Harald\bibnamedelima F.},
            giveni={H\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {Springer US}%
-      }
       \strng{namehash}{3ad91240b5914c63a991a3efa7a4e721}
       \strng{fullhash}{5a396cadeb3b0851fe6fecf923380616}
       \strng{fullhashraw}{5a396cadeb3b0851fe6fecf923380616}
@@ -269,7 +266,7 @@
       \verb 10.1038/s41467-021-23499-w
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/2IGTLRPL/s41467-021-23499-w.pdf
+      \verb /home/habi/Zotero/storage/2IGTLRPL/s41467-021-23499-w.pdf
       \endverb
     \endentry
     \entry{Hlushchuk2020}{article}{}{}
@@ -347,7 +344,7 @@
       \verb 10.1007/s00429-020-02158-8
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/IWK6PIYP/Hlushchuk et al. - 2020 - Innovative high-resolution microCT imaging of animal brain vasculature.pdf
+      \verb /home/habi/Zotero/storage/IWK6PIYP/Hlushchuk et al. - 2020 - Innovative high-resolution microCT imaging of animal brain vasculature.pdf
       \endverb
     \endentry
     \entry{Wuthrich2020}{article}{}{}
@@ -453,9 +450,6 @@
            given={Adriano},
            giveni={A\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {Elsevier B.V}%
-      }
       \strng{namehash}{17db22efeb1e0dbbd0e5da060d62f54b}
       \strng{fullhash}{818e1c73dcf02d27d018c35cd38035d4}
       \strng{fullhashraw}{818e1c73dcf02d27d018c35cd38035d4}
@@ -476,7 +470,7 @@
       \verb 10.1016/j.msec.2020.111311
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/FI29PAE3/Wüthrich et al. - 2020 - Development of vascularized nerve scaffold using perfusion-decellularization and recellularization(3).pdf;/Users/habi/Zotero/storage/H7PE4KYH/Wüthrich et al. - 2020 - Development of vascularized nerve scaffold using perfusion-decellularization and recellularization(2).pdf
+      \verb /home/habi/Zotero/storage/FI29PAE3/Wüthrich et al. - 2020 - Development of vascularized nerve scaffold using perfusion-decellularization and recellularization(3).pdf;/home/habi/Zotero/storage/H7PE4KYH/Wüthrich et al. - 2020 - Development of vascularized nerve scaffold using perfusion-decellularization and recellularization(2).pdf
       \endverb
     \endentry
     \entry{Zubler2021}{article}{}{}
@@ -511,9 +505,6 @@
            familyi={O\bibinitperiod},
            given={Radu},
            giveni={R\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Elsevier GmbH}%
       }
       \strng{namehash}{b52b668f6babc3e706c1417fd95c6f8a}
       \strng{fullhash}{02ccb6238c7ce524764838bf8274c0b3}
@@ -594,9 +585,6 @@
            given={Valentin},
            giveni={V\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {Public Library of Science}%
-      }
       \strng{namehash}{b5d39536ff21f9f8a3df67677d00614d}
       \strng{fullhash}{54eb8171df18aa5ff409e125aaa76b1f}
       \strng{fullhashraw}{54eb8171df18aa5ff409e125aaa76b1f}
@@ -622,7 +610,7 @@
       \verb 10.1371/journal.pone.0228333
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/WTJU4FVL/Messerli et al. - 2020 - Adaptation mechanism of the adult zebrafish respiratory organ to endurance training(2).pdf
+      \verb /home/habi/Zotero/storage/WTJU4FVL/Messerli et al. - 2020 - Adaptation mechanism of the adult zebrafish respiratory organ to endurance training(2).pdf
       \endverb
     \endentry
     \entry{Trappetti2021}{article}{}{}
@@ -688,9 +676,6 @@
            given={Valentin},
            giveni={V\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {Elsevier}%
-      }
       \strng{namehash}{d47f5a2d69fc7ed85f604bc5c1084c5b}
       \strng{fullhash}{45451aae11e455d443d10ec0425f5597}
       \strng{fullhashraw}{45451aae11e455d443d10ec0425f5597}
@@ -715,7 +700,7 @@
       \verb 10.1016/j.ijrobp.2021.07.1717
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/JYNQVSIU/Trappetti et al. - 2021 - Synchrotron Microbeam Radiation Therapy for the Treatment of Lung Carcinoma A Preclinical Study.pdf
+      \verb /home/habi/Zotero/storage/JYNQVSIU/Trappetti et al. - 2021 - Synchrotron Microbeam Radiation Therapy for the Treatment of Lung Carcinoma A Preclinical Study.pdf
       \endverb
     \endentry
     \entry{Bochud2021}{article}{}{}
@@ -740,9 +725,6 @@
            familyi={N\bibinitperiod},
            given={Eike},
            giveni={E\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Pensoft Publishers}%
       }
       \strng{namehash}{98f0e7802575f8679447b220e3944824}
       \strng{fullhash}{c874b748b6e1420bdb71633e7d0c322f}
@@ -769,7 +751,7 @@
       \verb 10.3897/zookeys.1073.73241
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/RWXUCG8R/Bochud et al. - 2021 - A new Diancta species of the family Diplommatinidae (Cyclophoroidea) from Vanua Levu Island, Fiji.pdf
+      \verb /home/habi/Zotero/storage/RWXUCG8R/Bochud et al. - 2021 - A new Diancta species of the family Diplommatinidae (Cyclophoroidea) from Vanua Levu Island, Fiji.pdf
       \endverb
     \endentry
     \entry{Halm2021}{article}{}{}
@@ -814,13 +796,13 @@
       \field{labeltitlesource}{title}
       \field{abstract}{This pilot study explores whether a human Thiel-embalmed temporal bone is suitable for generating an accurate and complete data set with micro-computed tomography (micro-CT) and whether solid iodine-staining improves visualization and facilitates segmentation of middle ear structures.}
       \field{issn}{1916-0216}
-      \field{title}{Micro-{{CT}} Imaging of {{Thiel-embalmed}} and Iodine-Stained Human Temporal Bone for {{3D}} Modeling}
+      \field{title}{Micro-{{CT}} Imaging of {{Thiel}}-Embalmed and Iodine-Stained Human Temporal Bone for {{3D}} Modeling}
       \field{year}{2021}
       \verb{doi}
       \verb 10.1186/s40463-021-00522-0
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/3MDRKJYR/Halm et al. - 2021 - Micro-CT imaging of Thiel-embalmed and iodine-stained human temporal bone for 3D modeling.pdf
+      \verb /home/habi/Zotero/storage/3MDRKJYR/Halm et al. - 2021 - Micro-CT imaging of Thiel-embalmed and iodine-stained human temporal bone for 3D modeling.pdf
       \endverb
     \endentry
     \entry{Kadlag2023}{article}{}{}
@@ -899,9 +881,6 @@
            given={David},
            giveni={D\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {Public Library of Science}%
-      }
       \strng{namehash}{ac161b79465fcbc2c754b936c9f27d1f}
       \strng{fullhash}{7157160f1cf7a6524f924104bbd2b4e9}
       \strng{fullhashraw}{7157160f1cf7a6524f924104bbd2b4e9}
@@ -928,7 +907,7 @@
       \verb 10.1371/journal.pone.0314261
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/PVAIRDJ9/Aaldijk et al. - 2025 - Contrast-enhanced Micro-CT imaging of a foetal female pelvic floor reveals anatomical details.pdf
+      \verb /home/habi/Zotero/storage/PVAIRDJ9/Aaldijk et al. - 2025 - Contrast-enhanced Micro-CT imaging of a foetal female pelvic floor reveals anatomical details.pdf
       \endverb
       \keyw{Connective tissue,Muscle differentiation,Muscle fibers,Muscle tissue,Pelvis,Rectum,Skeletal muscles,Smooth muscles}
     \endentry
@@ -976,7 +955,7 @@
       \verb gjpw2d
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/5B9UNST7/Haberthür et al. - 2021 - Automated segmentation and description of the inte.pdf;/Users/habi/Zotero/storage/7IICXMLR/s12903-021-01551-x.html
+      \verb /home/habi/Zotero/storage/5B9UNST7/Haberthür et al. - 2021 - Automated segmentation and description of the inte.pdf;/home/habi/Zotero/storage/7IICXMLR/s12903-021-01551-x.html
       \endverb
       \keyw{Automated segmentation,Biomedical image analysis,Internal tooth morphology,Micro-CT,Physiological foramen geometry,Root canal configuration}
     \endentry
@@ -1013,9 +992,6 @@
            given={Ruslan},
            giveni={R\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {Public Library of Science}%
-      }
       \strng{namehash}{7b578b3863fde0aa59a94fe262c5ab64}
       \strng{fullhash}{8015d964f7565cf1d07afc51cfc0746e}
       \strng{fullhashraw}{8015d964f7565cf1d07afc51cfc0746e}
@@ -1043,7 +1019,7 @@
       \verb gsst8t
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/KA9CXT3X/Haberthür et al. - 2023 - Microtomographic investigation of a large corpus o.pdf
+      \verb /home/habi/Zotero/storage/KA9CXT3X/Haberthür et al. - 2023 - Microtomographic investigation of a large corpus o.pdf
       \endverb
       \keyw{Data acquisition,Data visualization,Fish biology,Image processing,Jaw,Otolith,Skull,X-ray radiography}
     \endentry
@@ -1110,9 +1086,6 @@
            given={Fred},
            giveni={F\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {Springer US}%
-      }
       \strng{namehash}{2ed2e64f00c4ed1070c31996864f39da}
       \strng{fullhash}{2dc5a31c0ea0e0786861de75f6908266}
       \strng{fullhashraw}{2dc5a31c0ea0e0786861de75f6908266}
@@ -1137,7 +1110,7 @@
       \verb 10.1007/s10278-013-9622-7
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/ANDPECX9/full-text.pdf
+      \verb /home/habi/Zotero/storage/ANDPECX9/full-text.pdf
       \endverb
     \endentry
     \entry{Cormack1963}{article}{}{}
@@ -1147,9 +1120,6 @@
            familyi={C\bibinitperiod},
            given={A.\bibnamedelimi M.},
            giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {American Institute of Physics}%
       }
       \strng{namehash}{ed7cf735165a23ae53379b52a3248bf0}
       \strng{fullhash}{ed7cf735165a23ae53379b52a3248bf0}
@@ -1176,7 +1146,7 @@
       \verb 10.1063/1.1729798
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/WZ3Q64RT/Cormack - 1963 - Representation of a Function by Its Line Integrals, with Some Radiological Applications.pdf
+      \verb /home/habi/Zotero/storage/WZ3Q64RT/Cormack - 1963 - Representation of a Function by Its Line Integrals, with Some Radiological Applications.pdf
       \endverb
     \endentry
     \entry{Hounsfield1976a}{article}{}{}
@@ -1218,8 +1188,8 @@
       \strng{authornamehash}{f11518cd561a6dbc0e299636fa234110}
       \strng{authorfullhash}{f11518cd561a6dbc0e299636fa234110}
       \strng{authorfullhashraw}{f11518cd561a6dbc0e299636fa234110}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{CT scanning has become an established diagnostic tool within the radiology department. This article covers some of the history of the development and early days of CT scanning. It is based upon the lecture given on the Memorial Day for Sir Godfrey Hounsfield during the British Institute of Radiology President's Conference 2005.}
@@ -1235,13 +1205,13 @@
       \verb 10.1259/bjr/29444122
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/QCVD4992/Beckmann - 2006 - CT scanning the early days.pdf
+      \verb /home/habi/Zotero/storage/QCVD4992/Beckmann - 2006 - CT scanning the early days.pdf
       \endverb
       \keyw{20th Century,Animals,Computer-Assisted,Equipment Design,History,Humans,Image Interpretation,Swine,Tomography,Tomography Scanners,X-Ray Computed,X-Ray Computed: history,X-Ray Computed: instrumentation}
     \endentry
     \entry{US3940625A}{misc}{}{}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labeltitlesource}{title}
       \field{howpublished}{https://patents.google.com/patent/US3940625A/}
       \field{title}{{{US3940625A}} - {{Apparatus}} for Examining Objects by Means of Penetrating Radiation - {{Google Patents}}}
@@ -1250,7 +1220,7 @@
       \field{urlyear}{2024}
       \field{urldateera}{ce}
       \verb{file}
-      \verb /Users/habi/Zotero/storage/B2HW3ZWE/US3940625A.html
+      \verb /home/habi/Zotero/storage/B2HW3ZWE/US3940625A.html
       \endverb
     \endentry
     \entry{Hsieh2003}{book}{}{}
@@ -1261,9 +1231,6 @@
            given={J},
            giveni={J\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {Society of Photo Optical}%
-      }
       \strng{namehash}{04723f860550f84b6efa7cbd0264669a}
       \strng{fullhash}{04723f860550f84b6efa7cbd0264669a}
       \strng{fullhashraw}{04723f860550f84b6efa7cbd0264669a}
@@ -1272,8 +1239,8 @@
       \strng{authornamehash}{04723f860550f84b6efa7cbd0264669a}
       \strng{authorfullhash}{04723f860550f84b6efa7cbd0264669a}
       \strng{authorfullhashraw}{04723f860550f84b6efa7cbd0264669a}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Computed Tomography: Principles, Design, Artifacts, and Recent Advances}
@@ -1304,9 +1271,6 @@
       \list{location}{1}{%
         {Cham}%
       }
-      \list{publisher}{1}{%
-        {Springer International Publishing}%
-      }
       \strng{namehash}{21278b324aca409573e33503968f922f}
       \strng{fullhash}{861994b9aefe2311db06444ea842fda4}
       \strng{fullhashraw}{861994b9aefe2311db06444ea842fda4}
@@ -1315,15 +1279,14 @@
       \strng{authornamehash}{21278b324aca409573e33503968f922f}
       \strng{authorfullhash}{861994b9aefe2311db06444ea842fda4}
       \strng{authorfullhashraw}{861994b9aefe2311db06444ea842fda4}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{Since Röntgen discovered x-rays at the end of the nineteenth century and established their usefulness for medical diagnostics imaging, many technological advances have allowed for x-rays to be employed in even more powerful ways. This includes utilizing x-rays for tomographic imaging and quantification.}
       \field{booktitle}{Springer {{Handbook}} of {{Microscopy}}}
       \field{isbn}{978-3-030-00069-1}
       \field{langid}{english}
-      \field{series}{Springer {{Handbooks}}}
       \field{title}{Microcomputed {{Tomography}}}
       \field{urlday}{25}
       \field{urlmonth}{9}
@@ -1361,8 +1324,8 @@
       \strng{authorfullhash}{f635c34fd0e821789bb7e8d8496b34dc}
       \strng{authorfullhashraw}{f635c34fd0e821789bb7e8d8496b34dc}
       \field{extraname}{1}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{A convolution-backprojection formula is deduced for direct reconstruction of a three-dimensional density function from a set of two-dimensional projections. The formula is approximate but has useful properties, including errors that are relatively small in many practical instances and a form that leads to convenient computation. It reduces to the standard fan-beam formula in the plane that is perpendicular to the axis of rotation and contains the point source. The algorithm is applied to a mathematical phantom as an example of its performance.}
@@ -1412,9 +1375,6 @@
            given={{\relax AM}},
            giveni={_\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {SPRINGER VERLAG 175 FIFTH AVE, NEW YORK, NY 10010}%
-      }
       \strng{namehash}{6bf61e7619c1b7debf80be6a44440d8a}
       \strng{fullhash}{1dfdfebea57e1009df80813781d1c3d4}
       \strng{fullhashraw}{1dfdfebea57e1009df80813781d1c3d4}
@@ -1424,8 +1384,8 @@
       \strng{authorfullhash}{1dfdfebea57e1009df80813781d1c3d4}
       \strng{authorfullhashraw}{1dfdfebea57e1009df80813781d1c3d4}
       \field{extraname}{2}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Calcified Tissue International}
@@ -1448,8 +1408,8 @@
       \strng{authornamehash}{a01d42e39c3e0003eeafdabee986f41f}
       \strng{authorfullhash}{a01d42e39c3e0003eeafdabee986f41f}
       \strng{authorfullhashraw}{a01d42e39c3e0003eeafdabee986f41f}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{http://xrayphysics.com/attenuation.html}
@@ -1473,8 +1433,8 @@
       \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
       \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
       \strng{authorfullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Beer--{{Lambert}} Law --- {{Wikipedia}}, {{The Free Encyclopedia}}}
@@ -1563,9 +1523,6 @@
            given={Albert},
            giveni={A\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {Nature Publishing Group, a division of Macmillan Publishers Limited. All Rights Reserved.}%
-      }
       \strng{namehash}{ad1bfba2c8792d8fa685fed6100cfb98}
       \strng{fullhash}{15eb877bfd5e9b93ab284d7309220074}
       \strng{fullhashraw}{15eb877bfd5e9b93ab284d7309220074}
@@ -1574,8 +1531,8 @@
       \strng{authornamehash}{ad1bfba2c8792d8fa685fed6100cfb98}
       \strng{authorfullhash}{15eb877bfd5e9b93ab284d7309220074}
       \strng{authorfullhashraw}{15eb877bfd5e9b93ab284d7309220074}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{shorttitle}
       \field{abstract}{Fiji is a distribution of the popular open-source software ImageJ focused on biological-image analysis. Fiji uses modern software engineering practices to combine powerful software libraries with a broad range of scripting languages to enable rapid prototyping of image-processing algorithms. Fiji facilitates the transformation of new algorithms into ImageJ plugins that can be shared with end users through an integrated update system. We propose Fiji as a platform for productive collaboration between computer science and biology research communities.}
@@ -1592,7 +1549,7 @@
       \verb 10.1038/nmeth.2019
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/B2RHUUNG/Schindelin et al. - 2012 - Fiji an open-source platform for biological-image analysis.pdf
+      \verb /home/habi/Zotero/storage/B2RHUUNG/Schindelin et al. - 2012 - Fiji an open-source platform for biological-image analysis.pdf
       \endverb
       \keyw{Algorithms,Animals,Brain,Brain: ultrastructure,Computational Biology,Computational Biology: methods,Computer-Assisted,Computer-Assisted: methods,Drosophila melanogaster,Drosophila melanogaster: ultrastructure,Image Enhancement,Image Enhancement: methods,Image Processing,Imaging,Information Dissemination,Software,Software Design,Three-Dimensional,Three-Dimensional: methods}
     \endentry
@@ -1669,9 +1626,6 @@
            given={Carol},
            giveni={C\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {IOS Press}%
-      }
       \strng{namehash}{48035973e2ebb91d3445f30ca56d312f}
       \strng{fullhash}{1588ee70032b792a3f649bc36fe0a6ca}
       \strng{fullhashraw}{1588ee70032b792a3f649bc36fe0a6ca}
@@ -1680,8 +1634,8 @@
       \strng{authornamehash}{48035973e2ebb91d3445f30ca56d312f}
       \strng{authorfullhash}{1588ee70032b792a3f649bc36fe0a6ca}
       \strng{authorfullhashraw}{1588ee70032b792a3f649bc36fe0a6ca}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Jupyter {{Notebooks}} -- a Publishing Format for Reproducible Computational Workflows}
@@ -1690,164 +1644,7 @@
       \verb 10.3233/978-1-61499-649-1-87
       \endverb
       \verb{file}
-      \verb /Users/habi/Zotero/storage/MA5JNYF8/Kluyver et al. - 2016 - Jupyter Notebooks -- a publishing format for reproducible computational workflows.pdf
-      \endverb
-    \endentry
-    \entry{Wolf2021}{article}{}{}
-      \name{author}{8}{}{%
-        {{hash=fdf6fa40a994c79d1b1f7f654c7601db}{%
-           family={Wolf},
-           familyi={W\bibinitperiod},
-           given={Thomas\bibnamedelima Gerhard},
-           giveni={T\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
-        {{hash=66c409447e6df454bc7bd4defd7c7cc0}{%
-           family={Anderegg},
-           familyi={A\bibinitperiod},
-           given={Andrea\bibnamedelima Lisa},
-           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
-        {{hash=31208204cf1e706905070d03cc964a87}{%
-           family={Haberthür},
-           familyi={H\bibinitperiod},
-           given={David},
-           giveni={D\bibinitperiod}}}%
-        {{hash=bebf43f0239ede97718fcc66e3a01528}{%
-           family={Khoma},
-           familyi={K\bibinitperiod},
-           given={Oleksiy-Zakhar},
-           giveni={O\bibinithyphendelim Z\bibinitperiod}}}%
-        {{hash=a9c0d1c3769020ff0f80e6e7b69b9a26}{%
-           family={Schumann},
-           familyi={S\bibinitperiod},
-           given={Sven},
-           giveni={S\bibinitperiod}}}%
-        {{hash=b3597c7650eb4253a7690899c1f9086e}{%
-           family={Boemke},
-           familyi={B\bibinitperiod},
-           given={Nane},
-           giveni={N\bibinitperiod}}}%
-        {{hash=b413c7aa5f3eeee1ff00f0eafe819414}{%
-           family={Wierichs},
-           familyi={W\bibinitperiod},
-           given={Richard\bibnamedelima Johannes},
-           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
-        {{hash=19d1c5f909bbd72b20042740109f3be6}{%
-           family={Hlushchuk},
-           familyi={H\bibinitperiod},
-           given={Ruslan},
-           giveni={R\bibinitperiod}}}%
-      }
-      \strng{namehash}{5af6331b2ccb7cdf421ff390877fcdfb}
-      \strng{fullhash}{795d028f9f4534239332966341d28877}
-      \strng{fullhashraw}{795d028f9f4534239332966341d28877}
-      \strng{bibnamehash}{5af6331b2ccb7cdf421ff390877fcdfb}
-      \strng{authorbibnamehash}{5af6331b2ccb7cdf421ff390877fcdfb}
-      \strng{authornamehash}{5af6331b2ccb7cdf421ff390877fcdfb}
-      \strng{authorfullhash}{795d028f9f4534239332966341d28877}
-      \strng{authorfullhashraw}{795d028f9f4534239332966341d28877}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{The aim of this study was to investigate the root canal system morphology by means of a root canal configuration (RCC) classification described with a four-digit system, the physiological foramen geometry and accessory canal frequency and morphology, of 101 mandibular canines (MaCa) of a Swiss-German population by means of micro-computed tomography. Micro-CT examination of the MaCa was performed and the obtained images analyzed with a 3D imaging software. In single-rooted MaCas, the most frequently observed RCCs were 1-1-1/1 (74.5\%) and 1-1-1/2 (14.3\%). Seven other RCCs were less frequently observed with a frequency from 4.1 to 1.0\%. One physiological foramen was observed in 80.6\% of the MaCas, two in 16.3\%, three in 1.0\% and four in 2.0\%. Accessory and connecting canals were apparent only in the middle and apical root thirds. Two-rooted MaCas occurred less frequently (n = 3). When one physiological foramen was present, the mean size of the narrow and wide diameters were 0.28 mm (\textpm{} 0.07) and 0.40 mm (\textpm{} 0.11), while the distance between physiological and anatomical foramen was 0.45 mm (\textpm{} 0.17). MaCas are predominantly single-rooted teeth with a 1-1-1/1 or 1-1-1/2 RCC. Most MaCas had one physiological foramen with an oval shape.}
-      \field{issn}{2045-2322}
-      \field{title}{Internal Morphology of 101 Mandibular Canines of a {{Swiss-German}} Population by Means of Micro-{{CT}}: {{An}} Ex Vivo Study}
-      \field{year}{2021}
-      \verb{doi}
-      \verb g7r8
-      \endverb
-      \verb{file}
-      \verb /Users/habi/Zotero/storage/AU948UHN/s41598-021-00758-w copy.pdf
-      \endverb
-    \endentry
-    \entry{Briseno-Marroquin2015}{article}{}{}
-      \name{author}{5}{}{%
-        {{hash=7a41b26f38c6ace1e4182a108e47e7b1}{%
-           family={{Briseño-Marroquín}},
-           familyi={B\bibinitperiod},
-           given={Benjamín},
-           giveni={B\bibinitperiod}}}%
-        {{hash=7aef301479a84587c1fa1fac608150bc}{%
-           family={Paqué},
-           familyi={P\bibinitperiod},
-           given={Frank},
-           giveni={F\bibinitperiod}}}%
-        {{hash=9e86a97a6f7cde113196bc98c4c70157}{%
-           family={Maier},
-           familyi={M\bibinitperiod},
-           given={Karolin},
-           giveni={K\bibinitperiod}}}%
-        {{hash=023b0e41ddb46e953e5d493dc3c263ba}{%
-           family={Willershausen},
-           familyi={W\bibinitperiod},
-           given={Brita},
-           giveni={B\bibinitperiod}}}%
-        {{hash=fdf6fa40a994c79d1b1f7f654c7601db}{%
-           family={Wolf},
-           familyi={W\bibinitperiod},
-           given={Thomas\bibnamedelima Gerhard},
-           giveni={T\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Elsevier Inc.}%
-      }
-      \strng{namehash}{09c4ee1f6a10347b20560e782ab5a3ce}
-      \strng{fullhash}{cbec28ac1f2fccd6b9b619b97b15669a}
-      \strng{fullhashraw}{cbec28ac1f2fccd6b9b619b97b15669a}
-      \strng{bibnamehash}{09c4ee1f6a10347b20560e782ab5a3ce}
-      \strng{authorbibnamehash}{09c4ee1f6a10347b20560e782ab5a3ce}
-      \strng{authornamehash}{09c4ee1f6a10347b20560e782ab5a3ce}
-      \strng{authorfullhash}{cbec28ac1f2fccd6b9b619b97b15669a}
-      \strng{authorfullhashraw}{cbec28ac1f2fccd6b9b619b97b15669a}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{Introduction The objective of this study was to propose a root canal configuration description method and to investigate the root canal system morphology of the maxillary first molar by means of micro-computed tomographic imaging. Methods The root canal configuration, foramina, and accessory canal frequency of 179 maxillary first molars were investigated by means of micro-computed tomographic imaging and 3-dimensional software imaging. The root canal configuration and main foramina number are described from coronal to apical with a 4-digit system. Results The most frequent root canal configurations were 1-1-1/1 (45.8\%), 2-2-2/2 (25.1\%) and 2-2-1/1 (10.1\%) in mesiobuccal roots and 1-1-1/1 in distobuccal (97.2\%) and palatal (98.9\%) roots. The first mesiobuccal (MB1) root canal had 1 accessory canal in 26.3\% of the teeth, the distobuccal root canal had 12.3\%, and the palatal root canal had 9.5\%; in the second mesiobuccal root canal, there was rarely 1 accessory canal. There was 1 accessory canal in 26.3\%, 12.3\%, and 9.5\% in the MB1, distobuccal, and palatal root canals, respectively. The MB1, distobuccal, and palatal root canals had 1 main foramen. The MB2 had 1 main foramen in 39.0\% of the teeth and no main foramen in 61.0\%. Conclusions The root canal configuration of maxillary first molars is quite diversified. Contrary to our expectations in this research, the mesiobuccal root has predominantly 1 root canal entrance and only 1 main foramen. Anatomic variations including connecting and accessory canals occur in any third of root.}
-      \field{issn}{00992399}
-      \field{month}{12}
-      \field{title}{Root {{Canal Morphology}} and {{Configuration}} of 179 {{Maxillary First Molars}} by {{Means}} of {{Micro}}--Computed {{Tomography}}: {{An Ex Vivo Study}}}
-      \field{urlday}{9}
-      \field{urlmonth}{11}
-      \field{urlyear}{2020}
-      \field{year}{2015}
-      \field{urldateera}{ce}
-      \verb{doi}
-      \verb 10.1016/j.joen.2015.09.007
-      \endverb
-      \verb{file}
-      \verb /Users/habi/Zotero/storage/5FRE65F7/full-text.pdf
-      \endverb
-      \keyw{Foramina,maxillary first molar,micro-computed tomography,morphology,root canal configuration}
-    \endentry
-    \entry{Haberthuer2020a}{article}{}{}
-      \name{author}{1}{}{%
-        {{hash=31208204cf1e706905070d03cc964a87}{%
-           family={Haberthür},
-           familyi={H\bibinitperiod},
-           given={David},
-           giveni={D\bibinitperiod}}}%
-      }
-      \strng{namehash}{31208204cf1e706905070d03cc964a87}
-      \strng{fullhash}{31208204cf1e706905070d03cc964a87}
-      \strng{fullhashraw}{31208204cf1e706905070d03cc964a87}
-      \strng{bibnamehash}{31208204cf1e706905070d03cc964a87}
-      \strng{authorbibnamehash}{31208204cf1e706905070d03cc964a87}
-      \strng{authornamehash}{31208204cf1e706905070d03cc964a87}
-      \strng{authorfullhash}{31208204cf1e706905070d03cc964a87}
-      \strng{authorfullhashraw}{31208204cf1e706905070d03cc964a87}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{month}{8}
-      \field{title}{Habi/Zmk-Tooth-Cohort: {{Used}} for Manuscript about Method}
-      \field{urlday}{9}
-      \field{urlmonth}{11}
-      \field{urlyear}{2020}
-      \field{year}{2020}
-      \field{urldateera}{ce}
-      \verb{doi}
-      \verb 10.5281/ZENODO.3999402
+      \verb /home/habi/Zotero/storage/MA5JNYF8/Kluyver et al. - 2016 - Jupyter Notebooks -- a publishing format for reproducible computational workflows.pdf
       \endverb
     \endentry
   \enddatalist
