@@ -17,7 +17,13 @@
 \shadowoffset{1pt}
 \shadowcolor{black}
 \usepackage{xspace}
-\usepackage{hyperref}% load last
+\usepackage{hyperref}
+\definecolor{ubRed}{HTML}{e4003c}
+\hypersetup{
+    colorlinks = true,
+    linkcolor = ubRed,
+    urlcolor = ubRed,
+}
 
 \newcommand{\imsize}{0.875\linewidth}% default width of image, slightly smaller so that everything fits on one page
 
@@ -26,7 +32,6 @@
 \extrafootheight{-0.5in}
 \newlength\imagewidth% needed for scalebar
 \newlength\imagescale% needed for scalebar
-\newcommand{\uct}{{\textmu}CT\xspace}% make our life easier
 \newcommand{\mct}{micro-CT\xspace}% make our life easier
 
 \title{Self-test questions for \href{https://ilias.unibe.ch/go/sess/3652789}{X-ray Micro-Tomography} lecture}
