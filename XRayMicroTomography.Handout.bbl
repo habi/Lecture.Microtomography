@@ -1210,8 +1210,8 @@
       \keyw{20th Century,Animals,Computer-Assisted,Equipment Design,History,Humans,Image Interpretation,Swine,Tomography,Tomography Scanners,X-Ray Computed,X-Ray Computed: history,X-Ray Computed: instrumentation}
     \endentry
     \entry{US3940625A}{misc}{}{}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labeltitlesource}{title}
       \field{howpublished}{https://patents.google.com/patent/US3940625A/}
       \field{title}{{{US3940625A}} - {{Apparatus}} for Examining Objects by Means of Penetrating Radiation - {{Google Patents}}}
@@ -1239,8 +1239,8 @@
       \strng{authornamehash}{04723f860550f84b6efa7cbd0264669a}
       \strng{authorfullhash}{04723f860550f84b6efa7cbd0264669a}
       \strng{authorfullhashraw}{04723f860550f84b6efa7cbd0264669a}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Computed Tomography: Principles, Design, Artifacts, and Recent Advances}
@@ -1279,8 +1279,8 @@
       \strng{authornamehash}{21278b324aca409573e33503968f922f}
       \strng{authorfullhash}{861994b9aefe2311db06444ea842fda4}
       \strng{authorfullhashraw}{861994b9aefe2311db06444ea842fda4}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{Since Röntgen discovered x-rays at the end of the nineteenth century and established their usefulness for medical diagnostics imaging, many technological advances have allowed for x-rays to be employed in even more powerful ways. This includes utilizing x-rays for tomographic imaging and quantification.}
@@ -1324,8 +1324,8 @@
       \strng{authorfullhash}{f635c34fd0e821789bb7e8d8496b34dc}
       \strng{authorfullhashraw}{f635c34fd0e821789bb7e8d8496b34dc}
       \field{extraname}{1}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{A convolution-backprojection formula is deduced for direct reconstruction of a three-dimensional density function from a set of two-dimensional projections. The formula is approximate but has useful properties, including errors that are relatively small in many practical instances and a form that leads to convenient computation. It reduces to the standard fan-beam formula in the plane that is perpendicular to the axis of rotation and contains the point source. The algorithm is applied to a mathematical phantom as an example of its performance.}
@@ -1384,13 +1384,137 @@
       \strng{authorfullhash}{1dfdfebea57e1009df80813781d1c3d4}
       \strng{authorfullhashraw}{1dfdfebea57e1009df80813781d1c3d4}
       \field{extraname}{2}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Calcified Tissue International}
       \field{title}{Investigation of 3-Dimensional Structure of Trabecular Bone by Computed-Tomography of Iliac Biopsy Samples}
       \field{year}{1983}
+    \endentry
+    \entry{KUJOORY1980}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=51dc5183f16ff97e43733ffc52fb246e}{%
+           family={KUJOORY},
+           familyi={K\bibinitperiod},
+           given={{\relax MOHAMMAD}},
+           giveni={_\bibinitperiod}}}%
+        {{hash=79ff0cce0a84fa93395256c1948dbaae}{%
+           family={HILLMAN},
+           familyi={H\bibinitperiod},
+           given={{\relax BRUCE}},
+           giveni={_\bibinitperiod}}}%
+        {{hash=95853418fac0f6cefd98eb42b64b0838}{%
+           family={BARRETT},
+           familyi={B\bibinitperiod},
+           given={{\relax HARRISON}},
+           giveni={_\bibinitperiod}}}%
+      }
+      \strng{namehash}{52340f9b45d325da535fee70345e43e4}
+      \strng{fullhash}{dc35f444b2f9a8f30910aeadf444593c}
+      \strng{fullhashraw}{dc35f444b2f9a8f30910aeadf444593c}
+      \strng{bibnamehash}{52340f9b45d325da535fee70345e43e4}
+      \strng{authorbibnamehash}{52340f9b45d325da535fee70345e43e4}
+      \strng{authornamehash}{52340f9b45d325da535fee70345e43e4}
+      \strng{authorfullhash}{dc35f444b2f9a8f30910aeadf444593c}
+      \strng{authorfullhashraw}{dc35f444b2f9a8f30910aeadf444593c}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0020-9996}
+      \field{month}{3}
+      \field{title}{High-{{Resolution Computed Tomography}} of the {{Normal Rat Nephrogram}}}
+      \field{year}{1980}
+    \endentry
+    \entry{Sato1981}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=3a9db10eca5d71f584fa68a7cc1fc2b3}{%
+           family={Sato},
+           familyi={S\bibinitperiod},
+           given={Takuso},
+           giveni={T\bibinitperiod}}}%
+        {{hash=66929df25954d77c92c343619f28ceb6}{%
+           family={Ikeda},
+           familyi={I\bibinitperiod},
+           given={Osamu},
+           giveni={O\bibinitperiod}}}%
+        {{hash=5903f2366903c35cd8c0316a2cb4282c}{%
+           family={Yamakoshi},
+           familyi={Y\bibinitperiod},
+           given={Yoshiki},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=544ecb6466d22bd86e2bf7e09c5a7286}{%
+           family={Tsubouchi},
+           familyi={T\bibinitperiod},
+           given={Mototaka},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{46c204a628d7e465a623f3c14c152d23}
+      \strng{fullhash}{59ce3f31a51a325a92e33200114991e7}
+      \strng{fullhashraw}{59ce3f31a51a325a92e33200114991e7}
+      \strng{bibnamehash}{46c204a628d7e465a623f3c14c152d23}
+      \strng{authorbibnamehash}{46c204a628d7e465a623f3c14c152d23}
+      \strng{authornamehash}{46c204a628d7e465a623f3c14c152d23}
+      \strng{authorfullhash}{59ce3f31a51a325a92e33200114991e7}
+      \strng{authorfullhashraw}{59ce3f31a51a325a92e33200114991e7}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A high-resolution high-contrast x-ray tomography system for imaging the structure of submillimeter-sized objects is constructed. A precise data acquisition mechanism to realize a sharp pencil beam, use of an optimum x-ray band to achieve high contrast, deconvolution processing to restore blurred projections, and the iterative revision method to compensate for physically unavailable data are incorporated into the system. Basic experimental results obtained for an optical fiber used as a test object show that the system has \textasciitilde 20- {$\mu$}m spatial resolution and good adsorption coefficient discrimination.}
+      \field{issn}{2155-3165}
+      \field{langid}{english}
+      \field{month}{11}
+      \field{title}{X-Ray Tomography for Microstructural Objects}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{1981}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1364/AO.20.003880
+      \endverb
+      \keyw{Computed tomography,Image reconstruction,Imaging systems,Imaging techniques,Projection systems,Spatial resolution}
+    \endentry
+    \entry{Elliott1982}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=c6da966d77b569d5da6eb6949309595e}{%
+           family={Elliott},
+           familyi={E\bibinitperiod},
+           given={J.\bibnamedelimi C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=5a5805a32e7cf202e0cf310f3cdc0590}{%
+           family={Dover},
+           familyi={D\bibinitperiod},
+           given={S.\bibnamedelimi D.},
+           giveni={S\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{cfd07b95aee6ad7e8ec15df2ef0b4aa2}
+      \strng{fullhash}{5de932c4744e33eb00ca4bcf480d4bbd}
+      \strng{fullhashraw}{5de932c4744e33eb00ca4bcf480d4bbd}
+      \strng{bibnamehash}{cfd07b95aee6ad7e8ec15df2ef0b4aa2}
+      \strng{authorbibnamehash}{cfd07b95aee6ad7e8ec15df2ef0b4aa2}
+      \strng{authornamehash}{cfd07b95aee6ad7e8ec15df2ef0b4aa2}
+      \strng{authorfullhash}{5de932c4744e33eb00ca4bcf480d4bbd}
+      \strng{authorfullhashraw}{5de932c4744e33eb00ca4bcf480d4bbd}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A microscope system based on the principles of computerized axial tomography is described for determining the distribution of the X-ray absorption coefficient in a slice from a solid object without c...}
+      \field{issn}{1365-2818}
+      \field{langid}{english}
+      \field{month}{5}
+      \field{title}{X-Ray Microtomography}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{1982}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1111/j.1365-2818.1982.tb00376.x
+      \endverb
     \endentry
     \entry{xrayphysics}{misc}{}{}
       \name{author}{1}{}{%
@@ -1645,6 +1769,57 @@
       \endverb
       \verb{file}
       \verb /home/habi/Zotero/storage/MA5JNYF8/Kluyver et al. - 2016 - Jupyter Notebooks -- a publishing format for reproducible computational workflows.pdf
+      \endverb
+    \endentry
+    \entry{Rijssel2022}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=3ff9d8bc30f1e2190bb0c49d3048d181}{%
+           family={Rijssel},
+           familyi={R\bibinitperiod},
+           given={Jacco\bibnamedelima C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{hash=345be64b212e8aead477225e8c891477}{%
+           family={Moser},
+           familyi={M\bibinitperiod},
+           given={Florian\bibnamedelima N.},
+           giveni={F\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+        {{hash=bea9b252b03c5dffd658d1954045d435}{%
+           family={Mwaiko},
+           familyi={M\bibinitperiod},
+           given={Salome},
+           giveni={S\bibinitperiod}}}%
+        {{hash=80b1719708477d2cb174bbfbea96ab2e}{%
+           family={Seehausen},
+           familyi={S\bibinitperiod},
+           given={Ole},
+           giveni={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{7a667856b9dc08da7692d70f3c15f449}
+      \strng{fullhash}{4bd025ecc62af0e659e3769ac6d09205}
+      \strng{fullhashraw}{4bd025ecc62af0e659e3769ac6d09205}
+      \strng{bibnamehash}{7a667856b9dc08da7692d70f3c15f449}
+      \strng{authorbibnamehash}{7a667856b9dc08da7692d70f3c15f449}
+      \strng{authornamehash}{7a667856b9dc08da7692d70f3c15f449}
+      \strng{authorfullhash}{4bd025ecc62af0e659e3769ac6d09205}
+      \strng{authorfullhashraw}{4bd025ecc62af0e659e3769ac6d09205}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The haplochromine cichlid fish of Lake Victoria, East Africa, are a recently diverged species flock where finding species structure with genetic data and reconstructing the phylogenetic relationships...}
+      \field{issn}{2045-7758}
+      \field{langid}{english}
+      \field{month}{12}
+      \field{title}{Strong Species Structure but Weak Geographical Structure in Demersal {{Lake Victoria}} Cichlids}
+      \field{urlday}{14}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1002/ece3.9669
       \endverb
     \endentry
   \enddatalist

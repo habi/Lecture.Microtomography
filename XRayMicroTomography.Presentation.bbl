@@ -1094,8 +1094,8 @@
       \strng{authornamehash}{2ed2e64f00c4ed1070c31996864f39da}
       \strng{authorfullhash}{2dc5a31c0ea0e0786861de75f6908266}
       \strng{authorfullhashraw}{2dc5a31c0ea0e0786861de75f6908266}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{issn}{0897-1889}
@@ -1129,8 +1129,8 @@
       \strng{authornamehash}{ed7cf735165a23ae53379b52a3248bf0}
       \strng{authorfullhash}{ed7cf735165a23ae53379b52a3248bf0}
       \strng{authorfullhashraw}{ed7cf735165a23ae53379b52a3248bf0}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{A method is given of finding a real function in a finite region of a plane given its line integrals along all straight lines intersecting the region. The solution found is applicable to three probl...}
@@ -1165,8 +1165,8 @@
       \strng{authornamehash}{5b87eb90495f912086684cbb9a03b999}
       \strng{authorfullhash}{5b87eb90495f912086684cbb9a03b999}
       \strng{authorfullhashraw}{5b87eb90495f912086684cbb9a03b999}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Historical Notes on Computerized Axial Tomography.}
@@ -1188,8 +1188,8 @@
       \strng{authornamehash}{f11518cd561a6dbc0e299636fa234110}
       \strng{authorfullhash}{f11518cd561a6dbc0e299636fa234110}
       \strng{authorfullhashraw}{f11518cd561a6dbc0e299636fa234110}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{CT scanning has become an established diagnostic tool within the radiology department. This article covers some of the history of the development and early days of CT scanning. It is based upon the lecture given on the Memorial Day for Sir Godfrey Hounsfield during the British Institute of Radiology President's Conference 2005.}
@@ -1392,6 +1392,130 @@
       \field{title}{Investigation of 3-Dimensional Structure of Trabecular Bone by Computed-Tomography of Iliac Biopsy Samples}
       \field{year}{1983}
     \endentry
+    \entry{KUJOORY1980}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=51dc5183f16ff97e43733ffc52fb246e}{%
+           family={KUJOORY},
+           familyi={K\bibinitperiod},
+           given={{\relax MOHAMMAD}},
+           giveni={_\bibinitperiod}}}%
+        {{hash=79ff0cce0a84fa93395256c1948dbaae}{%
+           family={HILLMAN},
+           familyi={H\bibinitperiod},
+           given={{\relax BRUCE}},
+           giveni={_\bibinitperiod}}}%
+        {{hash=95853418fac0f6cefd98eb42b64b0838}{%
+           family={BARRETT},
+           familyi={B\bibinitperiod},
+           given={{\relax HARRISON}},
+           giveni={_\bibinitperiod}}}%
+      }
+      \strng{namehash}{52340f9b45d325da535fee70345e43e4}
+      \strng{fullhash}{dc35f444b2f9a8f30910aeadf444593c}
+      \strng{fullhashraw}{dc35f444b2f9a8f30910aeadf444593c}
+      \strng{bibnamehash}{52340f9b45d325da535fee70345e43e4}
+      \strng{authorbibnamehash}{52340f9b45d325da535fee70345e43e4}
+      \strng{authornamehash}{52340f9b45d325da535fee70345e43e4}
+      \strng{authorfullhash}{dc35f444b2f9a8f30910aeadf444593c}
+      \strng{authorfullhashraw}{dc35f444b2f9a8f30910aeadf444593c}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0020-9996}
+      \field{month}{3}
+      \field{title}{High-{{Resolution Computed Tomography}} of the {{Normal Rat Nephrogram}}}
+      \field{year}{1980}
+    \endentry
+    \entry{Sato1981}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=3a9db10eca5d71f584fa68a7cc1fc2b3}{%
+           family={Sato},
+           familyi={S\bibinitperiod},
+           given={Takuso},
+           giveni={T\bibinitperiod}}}%
+        {{hash=66929df25954d77c92c343619f28ceb6}{%
+           family={Ikeda},
+           familyi={I\bibinitperiod},
+           given={Osamu},
+           giveni={O\bibinitperiod}}}%
+        {{hash=5903f2366903c35cd8c0316a2cb4282c}{%
+           family={Yamakoshi},
+           familyi={Y\bibinitperiod},
+           given={Yoshiki},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=544ecb6466d22bd86e2bf7e09c5a7286}{%
+           family={Tsubouchi},
+           familyi={T\bibinitperiod},
+           given={Mototaka},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{46c204a628d7e465a623f3c14c152d23}
+      \strng{fullhash}{59ce3f31a51a325a92e33200114991e7}
+      \strng{fullhashraw}{59ce3f31a51a325a92e33200114991e7}
+      \strng{bibnamehash}{46c204a628d7e465a623f3c14c152d23}
+      \strng{authorbibnamehash}{46c204a628d7e465a623f3c14c152d23}
+      \strng{authornamehash}{46c204a628d7e465a623f3c14c152d23}
+      \strng{authorfullhash}{59ce3f31a51a325a92e33200114991e7}
+      \strng{authorfullhashraw}{59ce3f31a51a325a92e33200114991e7}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A high-resolution high-contrast x-ray tomography system for imaging the structure of submillimeter-sized objects is constructed. A precise data acquisition mechanism to realize a sharp pencil beam, use of an optimum x-ray band to achieve high contrast, deconvolution processing to restore blurred projections, and the iterative revision method to compensate for physically unavailable data are incorporated into the system. Basic experimental results obtained for an optical fiber used as a test object show that the system has \textasciitilde 20- {$\mu$}m spatial resolution and good adsorption coefficient discrimination.}
+      \field{issn}{2155-3165}
+      \field{langid}{english}
+      \field{month}{11}
+      \field{title}{X-Ray Tomography for Microstructural Objects}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{1981}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1364/AO.20.003880
+      \endverb
+      \keyw{Computed tomography,Image reconstruction,Imaging systems,Imaging techniques,Projection systems,Spatial resolution}
+    \endentry
+    \entry{Elliott1982}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=c6da966d77b569d5da6eb6949309595e}{%
+           family={Elliott},
+           familyi={E\bibinitperiod},
+           given={J.\bibnamedelimi C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=5a5805a32e7cf202e0cf310f3cdc0590}{%
+           family={Dover},
+           familyi={D\bibinitperiod},
+           given={S.\bibnamedelimi D.},
+           giveni={S\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{cfd07b95aee6ad7e8ec15df2ef0b4aa2}
+      \strng{fullhash}{5de932c4744e33eb00ca4bcf480d4bbd}
+      \strng{fullhashraw}{5de932c4744e33eb00ca4bcf480d4bbd}
+      \strng{bibnamehash}{cfd07b95aee6ad7e8ec15df2ef0b4aa2}
+      \strng{authorbibnamehash}{cfd07b95aee6ad7e8ec15df2ef0b4aa2}
+      \strng{authornamehash}{cfd07b95aee6ad7e8ec15df2ef0b4aa2}
+      \strng{authorfullhash}{5de932c4744e33eb00ca4bcf480d4bbd}
+      \strng{authorfullhashraw}{5de932c4744e33eb00ca4bcf480d4bbd}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A microscope system based on the principles of computerized axial tomography is described for determining the distribution of the X-ray absorption coefficient in a slice from a solid object without c...}
+      \field{issn}{1365-2818}
+      \field{langid}{english}
+      \field{month}{5}
+      \field{title}{X-Ray Microtomography}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{1982}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1111/j.1365-2818.1982.tb00376.x
+      \endverb
+    \endentry
     \entry{xrayphysics}{misc}{}{}
       \name{author}{1}{}{%
         {{hash=a01d42e39c3e0003eeafdabee986f41f}{%
@@ -1408,8 +1532,8 @@
       \strng{authornamehash}{a01d42e39c3e0003eeafdabee986f41f}
       \strng{authorfullhash}{a01d42e39c3e0003eeafdabee986f41f}
       \strng{authorfullhashraw}{a01d42e39c3e0003eeafdabee986f41f}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{http://xrayphysics.com/attenuation.html}
@@ -1433,8 +1557,8 @@
       \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
       \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
       \strng{authorfullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Beer--{{Lambert}} Law --- {{Wikipedia}}, {{The Free Encyclopedia}}}
@@ -1531,8 +1655,8 @@
       \strng{authornamehash}{ad1bfba2c8792d8fa685fed6100cfb98}
       \strng{authorfullhash}{15eb877bfd5e9b93ab284d7309220074}
       \strng{authorfullhashraw}{15eb877bfd5e9b93ab284d7309220074}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{shorttitle}
       \field{abstract}{Fiji is a distribution of the popular open-source software ImageJ focused on biological-image analysis. Fiji uses modern software engineering practices to combine powerful software libraries with a broad range of scripting languages to enable rapid prototyping of image-processing algorithms. Fiji facilitates the transformation of new algorithms into ImageJ plugins that can be shared with end users through an integrated update system. We propose Fiji as a platform for productive collaboration between computer science and biology research communities.}
