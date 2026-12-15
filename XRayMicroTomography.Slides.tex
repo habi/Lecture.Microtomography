@@ -153,6 +153,10 @@
             }%
         \end{column}%
     \end{columns}%
+    \note{\textquote[\href{https://web.archive.org/web/20201130105230/https://www.bruker.com/products/microtomography/micro-ct-for-sample-scanning/x-ray-micro-ct-microtomography.html}{Bruker website (from Nov 30, 2020)}]{Micro computed tomography or \emph{\mct} is x-ray imaging in 3D, by the same method used in hospital CT (or \emph{CAT}) scans, but on a small scale with massively increased resolution.
+            It really represents 3D microscopy, where very fine scale internal structure of objects is imaged non-destructively.
+        No sample preparation, no staining, no thin slicing - a single scan will image your sample's complete internal 3D structure at high resolution, plus you get your intact sample back at the end!}
+    }    
 \end{frame}
 
 \subsection{Imaging methods}
@@ -188,10 +192,6 @@
         \includegraphics[height=\imageheight]{./movies/ct-scanner/ct-scanner0001}%
         \source{youtu.be/2CWpZKuy-NE}{}%
     }%
-    \note{\textquote[\href{https://web.archive.org/web/20201130105230/https://www.bruker.com/products/microtomography/micro-ct-for-sample-scanning/x-ray-micro-ct-microtomography.html}{Bruker website (from Nov 30, 2020)}]{Micro computed tomography or \emph{\mct} is x-ray imaging in 3D, by the same method used in hospital CT (or \emph{CAT}) scans, but on a small scale with massively increased resolution.
-            It really represents 3D microscopy, where very fine scale internal structure of objects is imaged non-destructively.
-        No sample preparation, no staining, no thin slicing - a single scan will image your sample's complete internal 3D structure at high resolution, plus you get your intact sample back at the end!}
-    }
 \end{frame}
 
 \subsection{History}
@@ -821,15 +821,17 @@
             \draw[|-|,white,shadowed] (209,23) -- (1055,26) node [sloped,midway,below] {\shadowtext{\(\approx\)\qty{5}{\milli\meter}}};%
         \end{tikzpicture}%
     }%
-    \note[item]<6|handout:0>{Fish 104016, Scan pharynx\_rec; scanned on 2021-02-04T13:30:11 on the SkyScan1272, with a voxel size of \qty{5.0}{\micro\meter}.}%
-    \note[item]<6|handout:0>{The distance between the two ends at the top is approximately \qty{5}{\milli\meter}.}%
+    \note[item]<6|handout:3>{Fish 104016, Scan pharynx\_rec; scanned on 2021-02-04T13:30:11 on the SkyScan1272, with a voxel size of \qty{5.0}{\micro\meter}.}%
+    \note[item]<6|handout:3>{The distance between the two ends at the top is approximately \qty{5}{\milli\meter}.}%
     \only<8|handout:0>{%
         \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.pj/104016.pj.animation.0}{000}{180}%
     }%
     \only<9|handout:0>{%
         \animategraphics[autoplay,width=\imagewidth,every=\everyframe]{24}{./movies/EAWAG/animation.pj/104016.pj.animation.}{0181}{0359}%
     }%
-    \note[item]<9|handout:0>{A human hair typically has a thickness ranging from \qtyrange{17}{181}{\micro\meter}, depending on various factors like the individual's hair type, age, and ethnicity. On average, most human hair strands fall between \qtyrange{50}{100}{\micro\meter} in diameter.}%
+%    \note[item]<9|handout:6>{One of the small teeth on the PJ is approximately the size of a human hair.
+%    	\textquote[\href{https://hypertextbook.com/facts/1999/BrianLey.shtml}{The Physics Factbook}]{\textelp{} the diameter of human hair \textelp{was found} to range from \qtyrange{17}{181}{\micro\meter}}, depending on various factors like the individual's hair type, age, and ethnicity.
+    	%\textquote[\href{https://en.wikipedia.org/wiki/Hair%27s_breadth}{Wikipedia: Hair's breadth}]{One nominal value often chosen is \qty{75}{\micro\meter}}}%
 \end{frame}
 
 \begin{frame}
