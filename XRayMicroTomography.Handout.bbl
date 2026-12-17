@@ -911,7 +911,7 @@
       \endverb
       \keyw{Connective tissue,Muscle differentiation,Muscle fibers,Muscle tissue,Pelvis,Rectum,Skeletal muscles,Smooth muscles}
     \endentry
-    \entry{Haberthuer2021}{article}{}{}
+    \entry{Haberthuer2021a}{article}{}{}
       \name{author}{3}{}{%
         {{hash=31208204cf1e706905070d03cc964a87}{%
            family={Haberthür},
@@ -1022,6 +1022,62 @@
       \verb /home/habi/Zotero/storage/KA9CXT3X/Haberthür et al. - 2023 - Microtomographic investigation of a large corpus o.pdf
       \endverb
       \keyw{Data acquisition,Data visualization,Fish biology,Image processing,Jaw,Otolith,Skull,X-ray radiography}
+    \endentry
+    \entry{Haberthuer2026}{misc}{}{}
+      \name{author}{5}{}{%
+        {{hash=31208204cf1e706905070d03cc964a87}{%
+           family={Haberthür},
+           familyi={H\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=3dce4f41ad52c2533ce5be8732c8684b}{%
+           family={Sulser},
+           familyi={S\bibinitperiod},
+           given={R.\bibnamedelimi Benjamin},
+           giveni={R\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=e4ec66c998ba5b70f00a1d91702e0c45}{%
+           family={Christen},
+           familyi={C\bibinitperiod},
+           given={Sheila},
+           giveni={S\bibinitperiod}}}%
+        {{hash=5bd77acc4c37c648136dfda66cecb819}{%
+           family={Peichel},
+           familyi={P\bibinitperiod},
+           given={Catherine},
+           giveni={C\bibinitperiod}}}%
+        {{hash=19d1c5f909bbd72b20042740109f3be6}{%
+           family={Hlushchuk},
+           familyi={H\bibinitperiod},
+           given={Ruslan},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{7b578b3863fde0aa59a94fe262c5ab64}
+      \strng{fullhash}{998e75cce1f265c7964881e7844ae574}
+      \strng{fullhashraw}{998e75cce1f265c7964881e7844ae574}
+      \strng{bibnamehash}{7b578b3863fde0aa59a94fe262c5ab64}
+      \strng{authorbibnamehash}{7b578b3863fde0aa59a94fe262c5ab64}
+      \strng{authornamehash}{7b578b3863fde0aa59a94fe262c5ab64}
+      \strng{authorfullhash}{998e75cce1f265c7964881e7844ae574}
+      \strng{authorfullhashraw}{998e75cce1f265c7964881e7844ae574}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{The threespine stickleback (*Gasterosteus aculeatus*) is a well-recognized model system for understanding adaptation to divergent habitats. For example, benthic (benthos-feeding) and limnetic (water-column-feeding) populations differ in phenotypic traits ...}
+      \field{eprinttype}{Authorea}
+      \field{langid}{english}
+      \field{month}{12}
+      \field{shorttitle}{From Multi-Specimen Scans to Individual Bones}
+      \field{title}{From Multi-Specimen Scans to Individual Bones: Automated Extraction and Efficient, Label-Guided Segmentation of Stickleback Micro-{{CT}} Data}
+      \field{urlday}{17}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.22541/authorea.15013221/v1
+      \endverb
     \endentry
     \entry{Clark2013}{article}{}{}
       \name{author}{12}{}{%
@@ -1769,57 +1825,6 @@
       \endverb
       \verb{file}
       \verb /home/habi/Zotero/storage/MA5JNYF8/Kluyver et al. - 2016 - Jupyter Notebooks -- a publishing format for reproducible computational workflows.pdf
-      \endverb
-    \endentry
-    \entry{Rijssel2022}{article}{}{}
-      \name{author}{4}{}{%
-        {{hash=3ff9d8bc30f1e2190bb0c49d3048d181}{%
-           family={Rijssel},
-           familyi={R\bibinitperiod},
-           given={Jacco\bibnamedelima C.},
-           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
-           prefix={van},
-           prefixi={v\bibinitperiod}}}%
-        {{hash=345be64b212e8aead477225e8c891477}{%
-           family={Moser},
-           familyi={M\bibinitperiod},
-           given={Florian\bibnamedelima N.},
-           giveni={F\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
-        {{hash=bea9b252b03c5dffd658d1954045d435}{%
-           family={Mwaiko},
-           familyi={M\bibinitperiod},
-           given={Salome},
-           giveni={S\bibinitperiod}}}%
-        {{hash=80b1719708477d2cb174bbfbea96ab2e}{%
-           family={Seehausen},
-           familyi={S\bibinitperiod},
-           given={Ole},
-           giveni={O\bibinitperiod}}}%
-      }
-      \strng{namehash}{7a667856b9dc08da7692d70f3c15f449}
-      \strng{fullhash}{4bd025ecc62af0e659e3769ac6d09205}
-      \strng{fullhashraw}{4bd025ecc62af0e659e3769ac6d09205}
-      \strng{bibnamehash}{7a667856b9dc08da7692d70f3c15f449}
-      \strng{authorbibnamehash}{7a667856b9dc08da7692d70f3c15f449}
-      \strng{authornamehash}{7a667856b9dc08da7692d70f3c15f449}
-      \strng{authorfullhash}{4bd025ecc62af0e659e3769ac6d09205}
-      \strng{authorfullhashraw}{4bd025ecc62af0e659e3769ac6d09205}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{The haplochromine cichlid fish of Lake Victoria, East Africa, are a recently diverged species flock where finding species structure with genetic data and reconstructing the phylogenetic relationships...}
-      \field{issn}{2045-7758}
-      \field{langid}{english}
-      \field{month}{12}
-      \field{title}{Strong Species Structure but Weak Geographical Structure in Demersal {{Lake Victoria}} Cichlids}
-      \field{urlday}{14}
-      \field{urlmonth}{12}
-      \field{urlyear}{2026}
-      \field{year}{2022}
-      \field{urldateera}{ce}
-      \verb{doi}
-      \verb 10.1002/ece3.9669
       \endverb
     \endentry
   \enddatalist

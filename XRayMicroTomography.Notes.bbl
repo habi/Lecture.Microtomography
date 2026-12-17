@@ -911,7 +911,7 @@
       \endverb
       \keyw{Connective tissue,Muscle differentiation,Muscle fibers,Muscle tissue,Pelvis,Rectum,Skeletal muscles,Smooth muscles}
     \endentry
-    \entry{Haberthuer2021}{article}{}{}
+    \entry{Haberthuer2021a}{article}{}{}
       \name{author}{3}{}{%
         {{hash=31208204cf1e706905070d03cc964a87}{%
            family={Haberthür},
@@ -1022,6 +1022,62 @@
       \verb /home/habi/Zotero/storage/KA9CXT3X/Haberthür et al. - 2023 - Microtomographic investigation of a large corpus o.pdf
       \endverb
       \keyw{Data acquisition,Data visualization,Fish biology,Image processing,Jaw,Otolith,Skull,X-ray radiography}
+    \endentry
+    \entry{Haberthuer2026}{misc}{}{}
+      \name{author}{5}{}{%
+        {{hash=31208204cf1e706905070d03cc964a87}{%
+           family={Haberthür},
+           familyi={H\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=3dce4f41ad52c2533ce5be8732c8684b}{%
+           family={Sulser},
+           familyi={S\bibinitperiod},
+           given={R.\bibnamedelimi Benjamin},
+           giveni={R\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=e4ec66c998ba5b70f00a1d91702e0c45}{%
+           family={Christen},
+           familyi={C\bibinitperiod},
+           given={Sheila},
+           giveni={S\bibinitperiod}}}%
+        {{hash=5bd77acc4c37c648136dfda66cecb819}{%
+           family={Peichel},
+           familyi={P\bibinitperiod},
+           given={Catherine},
+           giveni={C\bibinitperiod}}}%
+        {{hash=19d1c5f909bbd72b20042740109f3be6}{%
+           family={Hlushchuk},
+           familyi={H\bibinitperiod},
+           given={Ruslan},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{7b578b3863fde0aa59a94fe262c5ab64}
+      \strng{fullhash}{998e75cce1f265c7964881e7844ae574}
+      \strng{fullhashraw}{998e75cce1f265c7964881e7844ae574}
+      \strng{bibnamehash}{7b578b3863fde0aa59a94fe262c5ab64}
+      \strng{authorbibnamehash}{7b578b3863fde0aa59a94fe262c5ab64}
+      \strng{authornamehash}{7b578b3863fde0aa59a94fe262c5ab64}
+      \strng{authorfullhash}{998e75cce1f265c7964881e7844ae574}
+      \strng{authorfullhashraw}{998e75cce1f265c7964881e7844ae574}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{The threespine stickleback (*Gasterosteus aculeatus*) is a well-recognized model system for understanding adaptation to divergent habitats. For example, benthic (benthos-feeding) and limnetic (water-column-feeding) populations differ in phenotypic traits ...}
+      \field{eprinttype}{Authorea}
+      \field{langid}{english}
+      \field{month}{12}
+      \field{shorttitle}{From Multi-Specimen Scans to Individual Bones}
+      \field{title}{From Multi-Specimen Scans to Individual Bones: Automated Extraction and Efficient, Label-Guided Segmentation of Stickleback Micro-{{CT}} Data}
+      \field{urlday}{17}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.22541/authorea.15013221/v1
+      \endverb
     \endentry
     \entry{Clark2013}{article}{}{}
       \name{author}{12}{}{%
