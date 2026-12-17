@@ -1,6 +1,7 @@
 % File used to compile *only* the notes from the slides
 % Like so we can have this PDF on our reMarkable
-\documentclass[handout]{beamer}% Compile handout version,
+\documentclass[handout]{beamer}% Compile handout version, deliberately 4:3 (not 16:9 like the presentation): note text comes out ~17% larger in the 4-on-1 layout for the reMarkable. The slide thumbnails overflow a bit, which is fine
+\let\nofiles\relax% beamer calls \nofiles for notes, which keeps biblatex from writing its .bcf
 \setbeameroption{show only notes}% and show *only* the notes
 \usepackage{pgfpages}% multiple pages on one
 \pgfpagesuselayout{4 on 1}[a4paper,landscape,border shrink=1mm]% 4 on 1 landscape is good enough to read on the reMarkable
