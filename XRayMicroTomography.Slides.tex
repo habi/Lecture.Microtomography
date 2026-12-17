@@ -285,6 +285,9 @@
         \begin{column}{0.49\linewidth}
             \centering%
             % https://www.cancerimagingarchive.net/nbia-search/?saved-cart=nbia-76761575299081509
+            % Fixed height of the full-size image (401/512 of its width), so that the right image doesn't move when the left one shrinks on <6>
+            \begin{minipage}[b][0.7832\linewidth][c]{\linewidth}% [b]: baseline at the bottom, so that \sourcecite stays below the image
+            \centering%
             \only<1-4|handout:1-4>{%
                 \pgfmathsetlength{\imagescale}{\imagewidth/512}%
                 \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
@@ -320,6 +323,7 @@
                     \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
                 \end{tikzpicture}%
             }%
+            \end{minipage}%
             \sourcecite{Clark2013}{Subject \emph{C3L-02465}}
         \end{column}%
         \begin{column}{0.49\linewidth}
