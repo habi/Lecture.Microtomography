@@ -16,6 +16,13 @@
 \usetikzlibrary{shadows,spy,calc}
 \usepackage{pgfplots}
 \usepackage{pgfplotstable}
+\pgfplotstableset{% defaults for all tables, can be overridden per table
+    col sep=comma,% the separator in our .csv files
+    every column/.style={string type},
+    every head row/.style={before row={\toprule}},
+    every row no 0/.style={after row=\midrule},
+    every last row/.style={after row=\bottomrule}
+}
 \usepackage{shadowtext}
 \shadowoffset{1pt}
 \shadowcolor{ubRed}
