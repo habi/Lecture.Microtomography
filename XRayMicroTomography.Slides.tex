@@ -158,7 +158,7 @@
     \note<2|handout:2>{\textquote[\href{https://web.archive.org/web/20201130105230/https://www.bruker.com/products/microtomography/micro-ct-for-sample-scanning/x-ray-micro-ct-microtomography.html}{Bruker website (from Nov 30, 2020)}]{Micro computed tomography or \emph{\mct} is x-ray imaging in 3D, by the same method used in hospital CT (or \emph{CAT}) scans, but on a small scale with massively increased resolution.
             It really represents 3D microscopy, where very fine scale internal structure of objects is imaged non-destructively.
         No sample preparation, no staining, no thin slicing - a single scan will image your sample's complete internal 3D structure at high resolution, plus you get your intact sample back at the end!}
-    }    
+    }
 \end{frame}
 
 \subsection{Imaging methods}
@@ -209,9 +209,9 @@
                 \item<3-> 1971:~\citeauthor{Hounsfield1976a}'s first clinical scanner (at EMI)~\cite{Hounsfield1976a}% https://www.radiologycafe.com/blog/a-brief-history-of-radiology/
                 \item<5-> Nobel Prize in 1979, jointly for Allan Cormack and Godfrey Hounsfield
                 \item<6-> CT generations: \alert<6|handout:6>{first}, \alert<7|handout:7>{second}, \alert<8|handout:8>{third}
-                \note[item]<6|handout:6>{pencil beam, translate–rotate}
-                \note[item]<6|handout:6>{narrow fan beam, translate–rotate}
-                \note[item]<6|handout:6>{wide fan beam (or cone beam), rotate only}
+                    \note[item]<6|handout:6>{pencil beam, translate–rotate}
+                    \note[item]<6|handout:6>{narrow fan beam, translate–rotate}
+                    \note[item]<6|handout:6>{wide fan beam (or cone beam), rotate only}
             \end{itemize}
         \end{column}
         \begin{column}{0.49\linewidth}
@@ -264,18 +264,18 @@
             \note[item]{\textquote[\href{https://en.wikipedia.org/wiki/Cone_beam_computed_tomography}{Wikipedia: Cone beam computed tomography}]{In the late 1990s, Dr.\ Yoshinori Arai in Japan and Dr.\ Piero Mozzo in Italy independently developed Cone Beam Computed Technology for oral and maxillofacial radiology.
             The first commercial system (the NewTom 9000) was introduced in the European market in 1996 and into the US market in 2001, by Italian company Quantitative Radiology (also known as QR, based in Verona).}}
         \item Feldkamp met with scientists at Henry Ford Hospital and the University of Michigan interested in understanding the relationship between the microstructure and biomechanical function of trabecular bone to study osteoporotic fractures~\cite{Feldkamp1983}
-	\pagebreak
-	\item First \mct{} images (1980s): rats~\cite{KUJOORY1980}, synthetic structures~\cite{Sato1981}, snails~\cite{Elliott1982}
-	\item Commercial systems: Scanco Medical (mid-1990s), SkyScan (1997)
+            \pagebreak
+        \item First \mct{} images (1980s): rats~\cite{KUJOORY1980}, synthetic structures~\cite{Sato1981}, snails~\cite{Elliott1982}
+        \item Commercial systems: Scanco Medical (mid-1990s), SkyScan (1997)
         \item Today: Non-destructive imaging for quantifying the (micro)structure of (organic) materials
-        \begin{itemize}
-        	\item Mineralized bone tissue and the relationships between the mechanical behavior of bone and its structural and compositional properties
+            \begin{itemize}
+                \item Mineralized bone tissue and the relationships between the mechanical behavior of bone and its structural and compositional properties
                 \item Teeth and their internal details
                 \item Tissues, small animals, and medical devices like stents and implants
                 \item Soft tissues and vasculature using radio-opaque contrast agents
                 \item Characterization of anatomical details in high resolution
-	\end{itemize}
-	\item \(\approx\)2500 \mct{} systems worldwide, >1000 publications per year
+            \end{itemize}
+        \item \(\approx\)2500 \mct{} systems worldwide, >1000 publications per year
     \end{itemize}
 \end{frame}
 
@@ -287,42 +287,42 @@
             % https://www.cancerimagingarchive.net/nbia-search/?saved-cart=nbia-76761575299081509
             % Fixed height of the full-size image (401/512 of its width), so that the right image doesn't move when the left one shrinks on <6>
             \begin{minipage}[b][0.7832\linewidth][c]{\linewidth}% [b]: baseline at the bottom, so that \sourcecite stays below the image
-            \centering%
-            \only<1-4|handout:1-4>{%
-                \pgfmathsetlength{\imagescale}{\imagewidth/512}%
-                \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
-                \def\y{361}% scalebar-y at 90% of image height of 401px = 361
-                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
-                    % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
-                    %\draw[|-|,blue,thick] (0,200) -- (512,200) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{250.0096}{\milli\meter} (512px) TEMPORARY!};
-                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
-                \end{tikzpicture}%
-            }%
-            \only<5|handout:0>{%
-                \pgfmathsetlength{\imagescale}{\imagewidth/512}%
-                \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
-                \def\y{361}% scalebar-y at 90% of image height of 401px = 361
-                \def\mag{5}% magnification of inset
-                \def\size{100}% size of inset
-                \begin{tikzpicture}[x=\imagescale,y=-\imagescale,spy using outlines={rectangle,magnification=\mag,size=\size,connect spies}]
-                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
-                    \spy [red] on (102,342) in node at (256,201) [anchor=center];
-                    % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
-                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
-                \end{tikzpicture}%
-            }%
-            \only<6|handout:5>{%
-                \renewcommand{\imagewidth}{0.1554\linewidth}% redefine the width only locally
-                \pgfmathsetlength{\imagescale}{\imagewidth/512}%
-                \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
-                \def\y{361}% scalebar-y at 90% of image height of 401px = 361
-                \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
-                    \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
-                    % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
-                    \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
-                \end{tikzpicture}%
-            }%
+                \centering%
+                \only<1-4|handout:1-4>{%
+                    \pgfmathsetlength{\imagescale}{\imagewidth/512}%
+                    \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
+                    \def\y{361}% scalebar-y at 90% of image height of 401px = 361
+                    \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                        \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
+                        % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
+                        %\draw[|-|,blue,thick] (0,200) -- (512,200) node [sloped,midway,above,fill=white,semitransparent,text opacity=1] {\qty{250.0096}{\milli\meter} (512px) TEMPORARY!};
+                        \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
+                    \end{tikzpicture}%
+                }%
+                \only<5|handout:0>{%
+                    \pgfmathsetlength{\imagescale}{\imagewidth/512}%
+                    \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
+                    \def\y{361}% scalebar-y at 90% of image height of 401px = 361
+                    \def\mag{5}% magnification of inset
+                    \def\size{100}% size of inset
+                    \begin{tikzpicture}[x=\imagescale,y=-\imagescale,spy using outlines={rectangle,magnification=\mag,size=\size,connect spies}]
+                        \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
+                        \spy [red] on (102,342) in node at (256,201) [anchor=center];
+                        % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
+                        \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
+                    \end{tikzpicture}%
+                }%
+                \only<6|handout:5>{%
+                    \renewcommand{\imagewidth}{0.1554\linewidth}% redefine the width only locally
+                    \pgfmathsetlength{\imagescale}{\imagewidth/512}%
+                    \def\x{316}% scalebar-x starting at golden ratio of image width of 512px = 316
+                    \def\y{361}% scalebar-y at 90% of image height of 401px = 361
+                    \begin{tikzpicture}[x=\imagescale,y=-\imagescale]
+                        \node[anchor=north west, inner sep=0pt, outer sep=0pt] at (0,0) {\includegraphics[width=\imagewidth]{./images/comparison/MAX_human}};
+                        % 512.000px = 250.0096mm -> 100px = 48830.000um -> 1.024px = 500um, 0.205px = 100um
+                        \draw[|-|,white,shadowed] (\x,\y) -- (\x+102.4,\y) node [midway,above] {\shadowtext{\qty{5}{\centi\meter}}};
+                    \end{tikzpicture}%
+                }%
             \end{minipage}%
             \sourcecite{Clark2013}{Subject \emph{C3L-02465}}
         \end{column}%
@@ -668,10 +668,10 @@
                             This has practical implications in the field of radiation protection and is the reason why materials with a high \(Z\) such as lead (\(Z= 82\)) are useful shielding materials.
                             The dependence of PEA on \(Z\) and \(E\) means that it is the major contributor to beam attenuation up to approximately \qty{30}{\kilo\electronvolt} when human tissues (\(Z=7.4\)) are irradiated.
                     At beam energies above this, the Compton effect predominates.}}
-                    \item Compton scattering is one of the principal forms of photon interaction.
-    It is proportional to the electron density of the material, \(\mu_\text{C} \propto \rho_e = \rho \, N_A \frac{Z}{A}\), and thus mostly to its physical density \(\rho\), since \(\frac{Z}{A} \approx 0.5\) for nearly all elements (except hydrogen).
-    \note[item]{\(\rho_e\) is the electron density, \(\rho\) the physical density, \(N_A\) the Avogadro constant, \(Z\) the atomic number and \(A\) the atomic mass of the material.}
-    \note[item]{The scattered photon loses energy, depending on the scattering angle \(\theta\): \(\lambda' - \lambda = \frac{h}{m_e c}\left(1-\cos{\theta}\right)\), where \(\lambda\) is the initial wavelength, \(\lambda'\) is the wavelength after scattering, \(h\) is the Planck constant, \(m_e\) is the electron rest mass and \(c\) is the speed of light.}
+                \item Compton scattering is one of the principal forms of photon interaction.
+                    It is proportional to the electron density of the material, \(\mu_\text{C} \propto \rho_e = \rho \, N_A \frac{Z}{A}\), and thus mostly to its physical density \(\rho\), since \(\frac{Z}{A} \approx 0.5\) for nearly all elements (except hydrogen).
+                    \note[item]{\(\rho_e\) is the electron density, \(\rho\) the physical density, \(N_A\) the Avogadro constant, \(Z\) the atomic number and \(A\) the atomic mass of the material.}
+                    \note[item]{The scattered photon loses energy, depending on the scattering angle \(\theta\): \(\lambda' - \lambda = \frac{h}{m_e c}\left(1-\cos{\theta}\right)\), where \(\lambda\) is the initial wavelength, \(\lambda'\) is the wavelength after scattering, \(h\) is the Planck constant, \(m_e\) is the electron rest mass and \(c\) is the speed of light.}
             \end{itemize}
         \item Lowering X-ray energy increases contrast
         \item X-ray penetration decreases exponentially with sample thickness: \(I(z) = I_0 \, e^{-\alpha z}\)~\cite[\ie{} Beer--Lambert law]{wiki:beer-lambert}
