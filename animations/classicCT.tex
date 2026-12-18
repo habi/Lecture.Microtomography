@@ -25,7 +25,7 @@
                 \draw[ubGrey,transparent,help lines,step=5mm] (-2.05,-2.05) grid (2.05,2.05);
             \end{pgfonlayer}
             % Stuff that stays put
-            \node[ubRedComplementary] at (0,0) (sample) {\Huge\faUser};
+            \node[ubRedComplementary] at (0,0) (sample) {\Huge\outlined{\faUser}};%
             % Stuff that moves
             \begin{scope}[rotate around={\n:(sample)}]
                 % Rotation arc
