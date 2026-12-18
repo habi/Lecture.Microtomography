@@ -30,6 +30,9 @@
 \usepackage{qrcode}
 \usepackage{ccicons}
 \usepackage{fontawesome5}
+\usepackage{pdfrender}
+% Icon (or any text) filled in the current color, with a thin black outline
+\newcommand{\outlined}[1]{\textpdfrender{TextRenderingMode=FillStroke,LineWidth=0.8pt,StrokeColor=black,LineJoinStyle=Round}{#1}}%0.8 pt is the same as 'thick' from TikZ
 \usepackage[eulergreek]{sansmath}
 \pgfplotsset{
     compat=1.18,
