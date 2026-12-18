@@ -13,6 +13,9 @@
     \definecolor{ubGrey}{HTML}{646363}%
     % split complementary images from https://www.sessions.edu/color-calculator/
     \definecolor{ubRedComplementary}{HTML}{2EE600}
+    % Icons with a black outline, as defined in preamble.tex
+    \usepackage{pdfrender}
+    \newcommand{\outlined}[1]{\textpdfrender{TextRenderingMode=FillStroke,LineWidth=0.8pt,StrokeColor=black,LineJoinStyle=Round}{#1}}
 }{}
 \begin{document}
 \begin{animateinline}[loop,every=\everyframe]{25}
