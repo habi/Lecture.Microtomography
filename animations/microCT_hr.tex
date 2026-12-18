@@ -13,6 +13,9 @@
     \definecolor{ubGrey}{HTML}{646363}%
     % split complementary images from https://www.sessions.edu/color-calculator/
     \definecolor{ubRedComplementary}{HTML}{2EE600}
+    % Icons with a black outline, as defined in preamble.tex
+    \usepackage{pdfrender}
+    \newcommand{\outlined}[1]{\textpdfrender{TextRenderingMode=FillStroke,LineWidth=0.8pt,StrokeColor=black,LineJoinStyle=Round}{#1}}
 }{}
 \begin{document}
 \begin{animateinline}[loop,every=\everyframe]{25}
@@ -43,7 +46,7 @@
                 \draw[->, thick,line cap=rect] (0.618,0.5) arc [start angle=0, end angle=180, radius=0.618];
                 \draw[->, thick,line cap=rect] (-0.618,0.5) arc [start angle=-180, end angle=0, radius=0.618];
                 % Sample
-                \node[ubRedComplementary] at (0,0) (sample) {\rotatebox{\n}{\tiny\outlined{\faFish}}};%
+                \node[ubRedComplementary] at (0,0.5) (sample) {\rotatebox{\n}{\tiny\outlined{\faFish}}};%
             \end{scope}
         \end{tikzpicture}
     }
